@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Система роста для косметологов | Валерий Панков</title>
+  <meta name="description" content="Бизнес-наставник для частных косметологов и владельцев студий: CRM, запись на 3 недели вперед, возврат базы и мягкие продажи без навязывания. Бесплатная 30-минутная диагностика.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://valeriy888-ship-it.github.io/pankov-system/">
+  <meta property="og:title" content="Система роста для косметологов | Валерий Панков">
+  <meta property="og:description" content="От хаоса в записях к управляемому доходу и свободным выходным. Бесплатная 30-минутная диагностика: Пн-Чт 14:00-20:00 Уфа.">
+  <meta property="og:image" content="https://valeriy888-ship-it.github.io/pankov-system/images/valery-pankov.jpg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="ПАНКОВ SYSTEM">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #1A201D;
+      --bg-dark-2: #222925;
+      --bg-footer: #141816;
+      --bg-cream: #FAF6F0;
+      --bg-white: #FFFFFF;
+      --text-dark: #1A201D;
+      --text-body: #333835;
+      --text-muted: #5F6763;
+      --text-light: #F4F1EC;
+      --text-light-muted: rgba(244, 241, 236, 0.72);
+      --orange: #E85D2A;
+      --orange-hover: #D24E1E;
+      --orange-soft: #FDF0EB;
+      --green: #1F6B4E;
+      --green-hover: #17543D;
+      --green-soft: #EBF4F0;
+      --border-light: rgba(26, 32, 29, 0.10);
+      --border-dark: rgba(255, 255, 255, 0.12);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+      --ff-head: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --ff-body: "PT Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --container: 1140px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: var(--ff-body);
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--text-body);
+      background: var(--bg-cream);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, h4 {
+      font-family: var(--ff-head);
+      margin: 0;
+      color: inherit;
+    }
+    p { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      font-family: var(--ff-head);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.25;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+      text-align: center;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--orange);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--orange-hover); }
+    .btn-green {
+      background: var(--green);
+      color: #FFFFFF;
+    }
+    .btn-green:hover { background: var(--green-hover); }
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.06);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+    .btn-soft-orange {
+      background: var(--orange-soft);
+      color: #A83A12;
+      border-color: rgba(232, 93, 42, 0.35);
+    }
+    .btn-soft-orange:hover {
+      background: var(--orange);
+      color: #FFFFFF;
+      border-color: var(--orange);
+    }
+    .btn-soft-green {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: rgba(31, 107, 78, 0.35);
+    }
+    .btn-soft-green:hover {
+      background: var(--green);
+      color: #FFFFFF;
+      border-color: var(--green);
+    }
+    .btn-sm {
+      min-height: 40px;
+      padding: 9px 16px;
+      font-size: 13px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(26, 32, 29, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-dark);
+      color: var(--text-light);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--ff-head);
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .brand span { color: var(--orange); }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-light-muted);
+    }
+    .nav-links a:hover { color: #FFFFFF; }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .header-phone {
+      display: none;
+      font-family: var(--ff-head);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-light);
+      white-space: nowrap;
+    }
+    .header-phone:hover { color: var(--orange); }
+
+    /* Hero */
+    .hero {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      padding: 48px 0 64px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(31, 107, 78, 0.25);
+      border: 1px solid rgba(31, 107, 78, 0.55);
+      color: #CBEAD9;
+      font-family: var(--ff-head);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(29px, 5vw, 44px);
+      font-weight: 900;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+    .hero-lead {
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--text-light-muted);
+      margin-bottom: 26px;
+      max-width: 540px;
+    }
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .hero-note {
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--text-light-muted);
+    }
+    .hero-note strong { color: #FFFFFF; }
+    .hero-photo-wrap {
+      position: relative;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    .hero-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .hero-badge {
+      position: relative;
+      margin: -28px 16px 0;
+      background: var(--bg-dark-2);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+    }
+    .hero-badge b {
+      display: block;
+      font-family: var(--ff-head);
+      font-size: 18px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+    .hero-badge span {
+      display: block;
+      font-size: 12px;
+      line-height: 1.35;
+      color: var(--text-light-muted);
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 64px 0;
+    }
+    .section--white { background: var(--bg-white); }
+    .section--cream { background: var(--bg-cream); }
+    .section--dark { background: var(--bg-dark-2); color: var(--text-light); }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+    .section-tag {
+      display: inline-block;
+      font-family: var(--ff-head);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 8px;
+    }
+    .section--dark .section-tag { color: #FF9F7A; }
+    .section-head h2 {
+      font-size: clamp(24px, 3.6vw, 34px);
+      font-weight: 900;
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+    .section--dark .section-head h2 { color: #FFFFFF; }
+    .section-head p {
+      font-size: 17px;
+      color: var(--text-muted);
+    }
+    .section--dark .section-head p { color: var(--text-light-muted); }
+
+    /* Grids */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    /* Cards */
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+    .section--white .card { background: var(--bg-cream); }
+    .card-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--orange-soft);
+      color: #A83A12;
+      font-family: var(--ff-head);
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+    .card p { color: var(--text-body); }
+
+    /* Cases */
+    .case-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .case-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .case-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .case-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pill-green {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--green-soft);
+      color: var(--green);
+      font-family: var(--ff-head);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .pill-orange {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--orange-soft);
+      color: #A83A12;
+      font-family: var(--ff-head);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .case-body h3 {
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text-dark);
+    }
+    .case-result {
+      font-family: var(--ff-head);
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--green);
+      line-height: 1.35;
+    }
+    .case-points {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-body);
+    }
+    .case-points li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 4px;
+    }
+    .case-points li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+    .cases-footer {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    /* Method */
+    .method-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .step-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 18px 0;
+      border-top: 1px solid var(--border-dark);
+    }
+    .step-item:first-child { border-top: 0; padding-top: 0; }
+    .step-badge {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #FFFFFF;
+      font-family: var(--ff-head);
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .step-item h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+    .step-item p {
+      color: var(--text-light-muted);
+      font-size: 15px;
+    }
+    .summary-panel {
+      background: var(--bg-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+    .summary-panel h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 14px;
+    }
+    .summary-list li {
+      padding: 10px 0;
+      border-top: 1px solid var(--border-dark);
+      color: var(--text-light);
+      font-size: 15px;
+    }
+    .summary-list li:first-child { border-top: 0; padding-top: 0; }
+    .summary-quote {
+      margin-top: 18px;
+      padding: 16px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 3px solid var(--orange);
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-light-muted);
+    }
+    .summary-quote strong { color: #FFFFFF; }
+
+    /* Articles */
+    .article-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .article-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text-dark);
+    }
+    .article-card p {
+      color: var(--text-body);
+      flex: 1;
+    }
+
+    /* Funnel / Channels */
+    .channel-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .channel-card h3 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+    .channel-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .channel-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* CTA + Form */
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .cta-points li {
+      padding: 10px 0 10px 26px;
+      position: relative;
+      border-top: 1px solid var(--border-dark);
+      color: var(--text-light);
+    }
+    .cta-points li:first-child { border-top: 0; }
+    .cta-points li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      color: #6CE0A9;
+      font-weight: 900;
+    }
+    .form-box {
+      background: var(--bg-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: block;
+      font-family: var(--ff-head);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-light);
+      margin-bottom: 6px;
+    }
+    .field input, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.06);
+      color: #FFFFFF;
+      font-family: var(--ff-body);
+      font-size: 15px;
+    }
+    .field input:focus, .field textarea:focus {
+      outline: 2px solid var(--orange);
+      border-color: var(--orange);
+    }
+    .field input::placeholder, .field textarea::placeholder {
+      color: rgba(244, 241, 236, 0.45);
+    }
+    .form-status {
+      margin-top: 12px;
+      font-size: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      display: none;
+    }
+    .form-status.ok {
+      display: block;
+      background: rgba(31, 107, 78, 0.35);
+      color: #DDF7E8;
+      border: 1px solid rgba(108, 224, 169, 0.45);
+    }
+    .form-status.err {
+      display: block;
+      background: rgba(232, 93, 42, 0.22);
+      color: #FFD9CA;
+      border: 1px solid rgba(232, 93, 42, 0.55);
+    }
+    .form-hint {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--text-light-muted);
+      line-height: 1.45;
+    }
+    .form-hint a {
+      color: #FFB699;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-footer);
+      color: var(--text-light-muted);
+      padding: 48px 0 92px;
+      font-size: 14px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      margin-bottom: 28px;
+    }
+    .footer-col h4 {
+      font-size: 14px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+    .footer-col li { margin-bottom: 8px; }
+    .footer-col a:hover { color: #FFFFFF; }
+    .footer-bottom {
+      padding-top: 20px;
+      border-top: 1px solid var(--border-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+    }
+
+    /* Compact mobile bottom bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(20, 24, 22, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      gap: 8px;
+    }
+    .mobile-bar .btn {
+      min-height: 44px;
+      padding: 8px 10px;
+      font-size: 13px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(12, 16, 14, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      width: 100%;
+      max-width: 640px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--bg-white);
+      color: var(--text-body);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      position: relative;
+    }
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      border: 1px solid var(--border-light);
+      background: var(--bg-cream);
+      color: var(--text-dark);
+      border-radius: 10px;
+      width: 36px;
+      height: 36px;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .modal-box h3 {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+      padding-right: 44px;
+    }
+    .modal-box h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin: 18px 0 8px;
+    }
+    .modal-box p { margin-bottom: 10px; }
+    .modal-box li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 8px;
+    }
+    .modal-box li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+    .modal-quote {
+      margin: 14px 0;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-cream);
+      border-left: 3px solid var(--orange);
+      font-size: 15px;
+      color: var(--text-dark);
+    }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .header-phone { display: inline-flex; }
+      .hero { padding: 64px 0 84px; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 48px; }
+      .hero-photo-wrap { margin: 0 0 0 auto; }
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .method-grid { grid-template-columns: 1.1fr 0.9fr; gap: 36px; }
+      .cta-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+      .footer-grid { grid-template-columns: 1.3fr 1fr 1fr 1.1fr; }
+      .site-footer { padding-bottom: 48px; }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="https://valeriy888-ship-it.github.io/pankov-system/" class="brand">
+      <img src="images/logo.png" alt="Логотип ПАНКОВ SYSTEM">
+      ПАНКОВ <span>SYSTEM</span>
+    </a>
+    <nav class="nav-links" aria-label="Навигация по сайту">
+      <a href="#problems">Проблемы</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#method">Метод</a>
+      <a href="#articles">Материалы</a>
+      <a href="#channels">Каналы</a>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+79174178388" class="header-phone">+7 917 417-83-88</a>
+      <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Запись на 30 мин</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Для частных косметологов и владельцев студий</div>
+        <h1>Запись на 3 недели вперед без выгорания и хаоса в блокноте</h1>
+        <p class="hero-lead">Бизнес-наставник Валерий Панков: помогаю навести порядок в записи, подключить CRM, вернуть спящую базу и спокойно поднять прайс через понятную систему.</p>
+        <div class="hero-cta-group">
+          <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Выбрать окно в DIKIDI (30 мин)</a>
+          <a href="#channels" class="btn btn-outline-light">Забрать план в боте</a>
+        </div>
+        <p class="hero-note"><strong>Бесплатная 30-минутная диагностика</strong> онлайн (Zoom или Telegram). График: <strong>Пн-Чт 14:00-20:00 Уфа</strong> (12:00-18:00 МСК).</p>
+      </div>
+      <div class="hero-photo-wrap">
+        <img src="images/valery-pankov.jpg" alt="Валерий Панков, бизнес-наставник для косметологов" class="hero-photo">
+        <div class="hero-badge">
+          <div>
+            <b>до 1 млн ₽/мес</b>
+            <span>масштаб бьюти-бизнеса (пик по CRM 852 000 ₽)</span>
+          </div>
+          <div>
+            <b>4-8 недель</b>
+            <span>сроки реальных кейсов клиентов</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="problems" class="section section--cream">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Узкие места</span>
+        <h2>Почему сильные мастера упираются в потолок дохода</h2>
+        <p>Когда все держится только на руках и личной памяти, рост выручки превращается в работу без выходных.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-num">01</div>
+          <h3>Выгорание и работа 6 дней в неделю</h3>
+          <p>График забит мелкими окнами, сообщения копятся поздно вечером, а чистый остаток денег не соответствует усталости.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">02</div>
+          <h3>Хаос в записях и неявки</h3>
+          <p>Блокнот и переписки в мессенджерах не напоминают клиентам о визите, не считают загрузку и не возвращают тех, кто пропал.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">03</div>
+          <h3>Страх поднимать прайс</h3>
+          <p>Кажется, что при повышении цены на 15-20% клиенты уйдут к соседям, хотя себестоимость времени и материалов растет.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">04</div>
+          <h3>Нет системного возврата базы</h3>
+          <p>Постоянные поиски новых клиентов забирают силы и деньги, пока десятки лояльных людей просто забыли записаться повторно.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Реальные кейсы</span>
+        <h2>Результаты внедрения системы за 4, 6 и 8 недель</h2>
+        <p>Проверенные истории из открытого альбома ВКонтакте с конкретной точкой А, шагами и сроками.</p>
+      </div>
+      <div class="grid-3">
+        <article class="case-card">
+          <img src="assets/case-nadezhda.jpg" alt="Кейс Надежды, студия My Masters, Уфа, 8 недель" loading="lazy">
+          <div class="case-body">
+            <div class="case-meta">
+              <span class="pill-green">Срок: 8 недель</span>
+              <span class="pill-orange">Студия</span>
+            </div>
+            <h3>Надежда, My Masters (Уфа)</h3>
+            <p class="case-result">~50 000 ₽ -> до 120 000 ₽/мес</p>
+            <ul class="case-points">
+              <li>Было: 6 дней в неделю и хаос в процессах</li>
+              <li>Сделали: дорожную карту, оцифровку и ИИ для рутины</li>
+              <li>Стало: рост дохода и график с выходными</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <img src="assets/case-svetlana.jpg" alt="Кейс Светланы, косметолог, Казань, 6 недель" loading="lazy">
+          <div class="case-body">
+            <div class="case-meta">
+              <span class="pill-green">Срок: 6 недель</span>
+              <span class="pill-orange">Частный мастер</span>
+            </div>
+            <h3>Светлана Мингазова (Казань)</h3>
+            <p class="case-result">~75 000 ₽ -> до 145 000 ₽/мес</p>
+            <ul class="case-points">
+              <li>Было: без выходных и усталость от соцсетей</li>
+              <li>Сделали: пересчет прайса, автонапоминания, ИИ для постов</li>
+              <li>Стало: 4 рабочих дня в неделю, 16 из 18 постоянных остались</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <img src="assets/case-elena.jpg" alt="Кейс Елены, косметолог, Самара, 4 недели" loading="lazy">
+          <div class="case-body">
+            <div class="case-meta">
+              <span class="pill-green">Срок: 4 недели</span>
+              <span class="pill-orange">Частный мастер</span>
+            </div>
+            <h3>Елена Соколова (Самара)</h3>
+            <p class="case-result">40-65 000 ₽ -> до 115 000 ₽/мес</p>
+            <ul class="case-points">
+              <li>Было: запись в блокноте и скачки дохода</li>
+              <li>Сделали: DIKIDI за вечер, скрипты общения, возврат базы</li>
+              <li>Стало: запись на 3 недели вперед</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="cases-footer">
+        <a href="https://vk.ru/album-234869084_311039054" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Смотреть альбом кейсов ВК</a>
+        <a href="https://vk.ru/topic-234869084_69357026" target="_blank" rel="noopener noreferrer" class="btn btn-soft-orange btn-sm">Читать отзывы ВК</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="section section--dark">
+    <div class="container method-grid">
+      <div>
+        <div class="section-head">
+          <span class="section-tag">Инженерный подход</span>
+          <h2>Бизнес кабинета работает как понятный механизм</h2>
+          <p>Я не обучаю техникам работы с кожей. Моя зона ответственности: цифры, CRM, возврат базы, спокойный сервис и выход из операционной рутины.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-badge">1</div>
+          <div>
+            <h3>Диагностика цифр и потерь</h3>
+            <p>Считаем стоимость рабочего часа, находим, где утекают деньги на пустых окнах, неявках и заниженном прайсе.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-badge">2</div>
+          <div>
+            <h3>Система мягкого общения и удержания</h3>
+            <p>Внедряем понятные скрипты записи, работы с листом ожидания и возврата спящей базы без скидок и давления.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-badge">3</div>
+          <div>
+            <h3>CRM, автонапоминания и ИИ-помощники</h3>
+            <p>Переносим базу в DIKIDI или удобную CRM, включаем автонапоминания и снимаем рутину контента и переписок.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="summary-panel">
+        <h3>Что вы получаете в системе</h3>
+        <ul class="summary-list">
+          <li><strong>Понятный график</strong> с выходными вместо работы 6-7 дней в неделю</li>
+          <li><strong>Прозрачная экономика</strong>: видно выручку, загрузку и реальную прибыль по дням</li>
+          <li><strong>Плотная запись на 3 недели</strong> за счет возврата постоянных и автонапоминаний</li>
+          <li><strong>Плавное повышение прайса</strong> без потери ядра постоянных клиентов</li>
+        </ul>
+        <div class="summary-quote">
+          <strong>Валерий Панков:</strong> инженер-дефектоскопист в прошлом, владелец бьюти-бизнеса (пик по CRM 852 000 ₽/мес). Помогаю выстраивать спокойную систему, где цифры предсказуемы.
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="articles" class="section section--cream">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Практические материалы</span>
+        <h2>Два коротких разбора для быстрого старта</h2>
+        <p>Без воды и медицинских советов: только бизнес-инструменты, которые можно внедрить в работу кабинета на этой неделе.</p>
+      </div>
+      <div class="grid-2">
+        <article class="article-card">
+          <span class="pill-orange">Продажи без давления</span>
+          <h3>Как спокойно говорить о ценности и стоимости</h3>
+          <p>Разбираем 4 шага делового общения на первой встрече: вопросы о задаче, прозрачный расчет стоимости, логика регулярных визитов и уважение к бюджету клиента.</p>
+          <div>
+            <button type="button" class="btn btn-soft-orange" data-open-modal="modal-sales">Открыть разбор статьи</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="pill-green">Автоматизация кабинета</span>
+          <h3>CRM как фундамент стабильной записи</h3>
+          <p>Зачем частному мастеру уходить от бумажного блокнота, как настроить автонапоминания, вернуть спящую базу и видеть реальные цифры загрузки с телефона.</p>
+          <div>
+            <button type="button" class="btn btn-soft-green" data-open-modal="modal-crm">Открыть разбор статьи</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Удобная воронка</span>
+        <h2>Заберите план в привычном мессенджере или выберите окно</h2>
+        <p>Кодовое слово <strong>ПЛАН</strong> во всех ботах выдает три практических подарка для наведения порядка в записи и прайсе.</p>
+      </div>
+      <div class="grid-2">
+        <div class="channel-card">
+          <span class="pill-orange">Быстрая запись</span>
+          <h3>DIKIDI (бесплатные 30 минут)</h3>
+          <p>Свободные окна: Пн-Чт, 14:00-20:00 Уфа (12:00-18:00 МСК). Пт-Вс выходные.</p>
+          <div class="channel-links">
+            <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Выбрать время в DIKIDI</a>
+          </div>
+        </div>
+        <div class="channel-card">
+          <span class="pill-green">Telegram</span>
+          <h3>Бот и канал «Косметолог и деньги»</h3>
+          <p>Короткие разборы, цифры кейсов и автовыдача материалов по слову ПЛАН.</p>
+          <div class="channel-links">
+            <a href="https://t.me/cosmetolog_money_bot" target="_blank" rel="noopener noreferrer" class="btn btn-green btn-sm">Открыть TG-бота</a>
+            <a href="https://t.me/cosmetolog_money" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Канал TG</a>
+          </div>
+        </div>
+        <div class="channel-card">
+          <span class="pill-green">Мессенджер MAX</span>
+          <h3>MAX-бот и канал</h3>
+          <p>Удобная выдача подарков в MAX и прямой контакт для записи на диагностику.</p>
+          <div class="channel-links">
+            <a href="https://max.ru/se14928272_bot" target="_blank" rel="noopener noreferrer" class="btn btn-green btn-sm">Открыть MAX-бота</a>
+            <a href="https://max.ru/channel_cosmetolog_money" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Канал MAX</a>
+          </div>
+        </div>
+        <div class="channel-card">
+          <span class="pill-orange">ВКонтакте</span>
+          <h3>Бот Senler и сообщество ВК</h3>
+          <p>Подарки в ВК по слову ПЛАН, реальные кейсы в альбоме и живые отзывы мастеров.</p>
+          <div class="channel-links">
+            <a href="https://vk.cc/d4IqT0" target="_blank" rel="noopener noreferrer" class="btn btn-soft-orange btn-sm">Бот ВК (Senler)</a>
+            <a href="https://vk.ru/cosmetolog_money" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Сообщество ВК</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta-form" class="section section--dark">
+    <div class="container cta-grid">
+      <div>
+        <div class="section-head">
+          <span class="section-tag">Бесплатная диагностика</span>
+          <h2>30-минутный разбор вашей системы записи и дохода</h2>
+          <p>Личная онлайн-встреча с Валерием Панковым в Zoom или Telegram. Спокойно разберем цифры, без давления и навязывания.</p>
+        </div>
+        <ul class="cta-points">
+          <li>Найдем главную утечку денег и свободного времени в вашем графике</li>
+          <li>Посчитаем реальную стоимость часа и потенциал роста прайса</li>
+          <li>Определим 3 понятных шага на ближайшие 30 дней</li>
+          <li>Свободные дни: Пн-Чт, 14:00-20:00 Уфа (12:00-18:00 МСК)</li>
+        </ul>
+      </div>
+
+      <div class="form-box">
+        <form id="main-contact-form" action="https://formspree.io/f/xlgejjdp" method="POST">
+          <div class="field">
+            <label for="f-name">Ваше имя *</label>
+            <input id="f-name" name="name" type="text" required placeholder="Например, Светлана">
+          </div>
+          <div class="field">
+            <label for="f-contact">Telegram, MAX, ВК или телефон *</label>
+            <input id="f-contact" name="contact" type="text" required placeholder="@username или +7 900 000-00-00">
+          </div>
+          <div class="field">
+            <label for="f-task">Главная задача сейчас (по желанию)</label>
+            <textarea id="f-task" name="message" rows="3" placeholder="Например: плотная запись, поднять чек, навести порядок в CRM"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Записаться на 30-минутную диагностику</button>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          <p class="form-hint">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой обработки данных</a>. Или выберите время сразу в <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer">DIKIDI</a>, напишите в <a href="https://t.me/Valeriy_Pankov" target="_blank" rel="noopener noreferrer">Telegram</a> или <a href="https://max.ru/u/f9LHodD0cOIY4AxMGRmLSmR3ktwdvR9i_TYcn8sKtbOhl1Jh7IIAXoB3x-s" target="_blank" rel="noopener noreferrer">MAX</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="https://valeriy888-ship-it.github.io/pankov-system/" class="brand" style="color: #FFFFFF; margin-bottom: 10px;">
+          <img src="images/logo.png" alt="">
+          ПАНКОВ <span>SYSTEM</span>
+        </a>
+        <p>Инженерный подход к управлению кабинетом косметолога: CRM, запись, возврат базы и спокойные продажи.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Воронка и запись</h4>
+        <ul>
+          <li><a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer">Онлайн-запись DIKIDI</a></li>
+          <li><a href="https://t.me/cosmetolog_money_bot" target="_blank" rel="noopener noreferrer">Telegram-бот</a></li>
+          <li><a href="https://max.ru/se14928272_bot" target="_blank" rel="noopener noreferrer">MAX-бот</a></li>
+          <li><a href="https://vk.cc/d4IqT0" target="_blank" rel="noopener noreferrer">ВК-бот Senler</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Сообщества и личная связь</h4>
+        <ul>
+          <li><a href="tel:+79174178388">+7 917 417-83-88 (Пн-Чт 14:00-20:00 Уфа)</a></li>
+          <li><a href="https://t.me/Valeriy_Pankov" target="_blank" rel="noopener noreferrer">Личный Telegram: @Valeriy_Pankov</a></li>
+          <li><a href="https://vk.ru/cosmetolog_money" target="_blank" rel="noopener noreferrer">Сообщество ВК</a></li>
+          <li><a href="https://vk.com/valeriy_pankov" target="_blank" rel="noopener noreferrer">Личный ВК</a></li>
+          <li><a href="https://max.ru/u/f9LHodD0cOIY4AxMGRmLSmR3ktwdvR9i_TYcn8sKtbOhl1Jh7IIAXoB3x-s" target="_blank" rel="noopener noreferrer">Личный MAX</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Статус и документы</h4>
+        <ul>
+          <li>Самозанятый Валерий Панков (НПД)</li>
+          <li>г. Уфа (UTC+5)</li>
+          <li><a href="https://vk.ru/album-234869084_311039054" target="_blank" rel="noopener noreferrer">Альбом кейсов ВК</a></li>
+          <li><a href="privacy.html">Политика конфиденциальности</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ПАНКОВ SYSTEM. Все права защищены.</span>
+      <span>Информация на сайте носит ознакомительный характер и не является публичной офертой.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Быстрые действия">
+  <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary">DIKIDI 30 мин</a>
+  <a href="https://t.me/cosmetolog_money_bot" target="_blank" rel="noopener noreferrer" class="btn btn-green">TG-бот</a>
+  <a href="https://max.ru/se14928272_bot" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">MAX-бот</a>
+</nav>
+
+<!-- Modal: Sales -->
+<div id="modal-sales" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sales-title">
+  <div class="modal-box">
+    <button type="button" class="modal-close" data-close-modal aria-label="Закрыть статью">×</button>
+    <span class="pill-orange" style="margin-bottom: 10px;">Продажи без давления</span>
+    <h3 id="modal-sales-title">Как спокойно говорить о ценности и стоимости</h3>
+    <p>Главная ошибка на первичной встрече: озвучивать цену в отрыве от задачи клиента. Инженерный подход строится через спокойный диалог и прозрачные условия.</p>
+    <h4>Алгоритм делового общения:</h4>
+    <ul>
+      <li><strong>Уточните прошлый опыт.</strong> Спросите, что клиент уже пробовал, что понравилось по сервису и какой результат хочет получить по времени и бюджету.</li>
+      <li><strong>Покажите маршрут и сроки.</strong> Объясните логику регулярных визитов и этапы работы понятным языком, без сложных терминов.</li>
+      <li><strong>Озвучьте полную стоимость заранее.</strong> Когда человек понимает бюджет на месяц или курс вперед, снимается страх скрытых доплат.</li>
+      <li><strong>Зафиксируйте следующий шаг.</strong> Предложите забронировать удобное окно прямо у администратора или через онлайн-запись.</li>
+    </ul>
+    <div class="modal-quote">
+      «Давайте сразу зафиксируем понятный график визитов и итоговую стоимость заранее, чтобы у вас не было неожиданных трат, а окно было закреплено в удобное время».
+    </div>
+    <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">Разобрать скрипты на 30-минутной диагностике</a>
+  </div>
+</div>
+
+<!-- Modal: CRM -->
+<div id="modal-crm" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-crm-title">
+  <div class="modal-box">
+    <button type="button" class="modal-close" data-close-modal aria-label="Закрыть статью">×</button>
+    <span class="pill-green" style="margin-bottom: 10px;">Автоматизация кабинета</span>
+    <h3 id="modal-crm-title">CRM как фундамент стабильной записи</h3>
+    <p>CRM это не просто календарь в телефоне. Это рабочий контур кабинета, который удерживает базу клиентов и показывает реальную экономику бизнеса.</p>
+    <h4>Что меняет внедрение CRM:</h4>
+    <ul>
+      <li><strong>Автоматические напоминания</strong> сокращают неявки и отмены в последний момент.</li>
+      <li><strong>История визитов клиента</strong> открывается за 3 секунды, ничего не теряется при смене телефона или администратора.</li>
+      <li><strong>Расчет выручки и среднего чека</strong> показывает реальные цифры по дням, часам и категориям услуг.</li>
+      <li><strong>Возврат спящей базы</strong> помогает вовремя напомнить постоянным клиентам о записи.</li>
+    </ul>
+    <h4>Критерии выбора CRM для частного мастера:</h4>
+    <ul>
+      <li>Удобное мобильное приложение и онлайн-запись по короткой ссылке.</li>
+      <li>Автоматические уведомления в мессенджеры и SMS.</li>
+      <li>Понятный интерфейс без лишних перегруженных модулей.</li>
+    </ul>
+    <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-green" style="width: 100%;">Подобрать CRM на 30-минутной диагностике</a>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('[data-open-modal]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = document.getElementById(btn.getAttribute('data-open-modal'));
+      if (target) {
+        target.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+    });
+  });
+
+  document.querySelectorAll('.modal-backdrop').forEach(function (modal) {
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal || e.target.closest('[data-close-modal]')) {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-backdrop.open').forEach(function (m) {
+        m.classList.remove('open');
+      });
+      document.body.style.overflow = '';
+    }
+  });
+
+  var form = document.getElementById('main-contact-form');
+  var statusBox = document.getElementById('form-status');
+  if (form) {
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      statusBox.className = 'form-status';
+      try {
+        var res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (res.ok) {
+          form.reset();
+          statusBox.className = 'form-status ok';
+          statusBox.textContent = 'Заявка отправлена. Свяжусь в рабочее время (Пн-Чт 14:00-20:00 Уфа). Для мгновенного выбора окна используйте ссылку DIKIDI выше.';
+        } else {
+          statusBox.className = 'form-status err';
+          statusBox.textContent = 'Не удалось отправить форму. Напишите напрямую в Telegram @Valeriy_Pankov или запишитесь через DIKIDI.';
+        }
+      } catch (err) {
+        statusBox.className = 'form-status err';
+        statusBox.textContent = 'Ошибка соединения. Пожалуйста, запишитесь через DIKIDI или напишите в MAX/Telegram.';
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  }
+</script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date();
+  for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+  (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+  ym(106064210, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/106064210" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+</body>
+</html>
