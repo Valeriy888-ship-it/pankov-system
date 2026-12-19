@@ -2,9 +2,9 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Система роста для косметологов | Валерий Панков</title>
-  <meta name="description" content="Бизнес-наставник для частных косметологов и владельцев студий: CRM, запись на 3 недели вперед, возврат базы и мягкие продажи без навязывания. Бесплатная 30-минутная диагностика.">
+  <meta name="description" content="Бизнес-наставник для частных косметологов и владельцев студий: CRM, запись на 3 недели вперед, возврат базы и мягкие продажи без давления. Бесплатная 30-минутная диагностика.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://valeriy888-ship-it.github.io/pankov-system/">
   <meta property="og:title" content="Система роста для косметологов | Валерий Панков">
@@ -21,33 +21,75 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://valeriy888-ship-it.github.io/pankov-system/#person",
+        "name": "Валерий Панков",
+        "url": "https://valeriy888-ship-it.github.io/pankov-system/",
+        "image": "https://valeriy888-ship-it.github.io/pankov-system/images/valery-pankov.jpg",
+        "telephone": "+79174178388",
+        "jobTitle": "Бизнес-наставник для косметологов и владельцев студий",
+        "description": "Помогаю выстроить управляемую систему записи, CRM, возврат базы и спокойные продажи без давления.",
+        "knowsAbout": ["бизнес-процессы", "CRM системы", "автоматизация записи", "удержание клиентов", "экономика салона"],
+        "sameAs": [
+          "https://vk.com/valeriy_pankov",
+          "https://vk.ru/cosmetolog_money",
+          "https://t.me/Valeriy_Pankov",
+          "https://t.me/cosmetolog_money",
+          "https://max.ru/u/f9LHodD0cOIY4AxMGRmLSmR3ktwdvR9i_TYcn8sKtbOhl1Jh7IIAXoB3x-s"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://valeriy888-ship-it.github.io/pankov-system/#business",
+        "name": "ПАНКОВ SYSTEM",
+        "url": "https://valeriy888-ship-it.github.io/pankov-system/",
+        "description": "Бизнес-наставничество, аудит процессов, внедрение CRM и возврат клиентской базы для бьюти-кабинетов.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "RU",
+          "addressLocality": "Уфа"
+        },
+        "telephone": "+79174178388",
+        "openingHours": "Mo-Th 14:00-20:00",
+        "areaServed": "RU"
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
-      --bg-dark: #1A201D;
-      --bg-dark-2: #222925;
-      --bg-footer: #141816;
-      --bg-cream: #FAF6F0;
+      --bg-obsidian: #101512;
+      --bg-pine: #161E19;
+      --bg-forest: #1E2922;
+      --bg-footer: #0C100E;
+      --bg-linen: #F5F1E9;
       --bg-white: #FFFFFF;
-      --text-dark: #1A201D;
-      --text-body: #333835;
-      --text-muted: #5F6763;
-      --text-light: #F4F1EC;
-      --text-light-muted: rgba(244, 241, 236, 0.72);
+      --ink: #171D1A;
+      --ink-body: #323935;
+      --ink-muted: #5C6560;
+      --ink-light: #F6F3EE;
+      --ink-light-muted: rgba(246, 243, 238, 0.72);
+      --green: #1E7A50;
+      --green-deep: #155B3B;
+      --green-soft: #E9F4EE;
       --orange: #E85D2A;
-      --orange-hover: #D24E1E;
+      --orange-deep: #CF4B1A;
       --orange-soft: #FDF0EB;
-      --green: #1F6B4E;
-      --green-hover: #17543D;
-      --green-soft: #EBF4F0;
-      --border-light: rgba(26, 32, 29, 0.10);
-      --border-dark: rgba(255, 255, 255, 0.12);
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 24px;
-      --radius-pill: 999px;
+      --line-light: rgba(23, 29, 26, 0.09);
+      --line-dark: rgba(255, 255, 255, 0.11);
       --ff-head: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --ff-body: "PT Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --container: 1140px;
+      --r-sm: 12px;
+      --r-md: 20px;
+      --r-lg: 28px;
+      --r-pill: 9999px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --container: 1160px;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -57,20 +99,18 @@
       font-family: var(--ff-body);
       font-size: 16px;
       line-height: 1.55;
-      color: var(--text-body);
-      background: var(--bg-cream);
+      color: var(--ink-body);
+      background: var(--bg-obsidian);
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
     img { max-width: 100%; height: auto; display: block; }
     a { color: inherit; text-decoration: none; }
-    h1, h2, h3, h4 {
-      font-family: var(--ff-head);
-      margin: 0;
-      color: inherit;
-    }
+    h1, h2, h3, h4 { font-family: var(--ff-head); margin: 0; color: inherit; }
     p { margin: 0; }
     ul { margin: 0; padding: 0; list-style: none; }
+    .tnum { font-variant-numeric: tabular-nums; }
 
     .container {
       width: 100%;
@@ -79,86 +119,106 @@
       padding: 0 20px;
     }
 
-    /* Buttons */
+    /* Page scale-down wrapper for modal depth hierarchy */
+    .page-shell {
+      min-height: 100vh;
+      width: 100%;
+      transition: transform 0.38s var(--ease-out), border-radius 0.38s var(--ease-out), filter 0.38s ease;
+      transform-origin: center top;
+      background: var(--bg-linen);
+    }
+    body.modal-open .page-shell {
+      transform: scale(0.975);
+      filter: brightness(0.84);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    /* Tactile Buttons (instant pointerdown response) */
     .btn {
+      position: relative;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      min-height: 48px;
+      min-height: 50px;
       padding: 12px 24px;
-      border-radius: var(--radius-sm);
+      border-radius: 14px;
       font-family: var(--ff-head);
       font-size: 14px;
       font-weight: 700;
-      line-height: 1.25;
-      border: 1.5px solid transparent;
+      line-height: 1.2;
+      border: 1px solid transparent;
       cursor: pointer;
-      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
       text-align: center;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 140ms var(--ease-out), background-color 180ms ease, box-shadow 200ms ease, border-color 180ms ease;
     }
-    .btn:active { transform: translateY(1px); }
+    .btn:active, .btn.is-pressed { transform: scale(0.965); }
+    .btn:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, button:focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 2px;
+    }
     .btn-primary {
-      background: var(--orange);
+      background: linear-gradient(180deg, #F06A37 0%, #E05421 100%);
       color: #FFFFFF;
+      box-shadow:
+        0 10px 24px -8px rgba(232, 93, 42, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
     }
-    .btn-primary:hover { background: var(--orange-hover); }
+    .btn-primary:hover {
+      background: linear-gradient(180deg, #F57342 0%, #D44B1A 100%);
+      box-shadow: 0 14px 30px -8px rgba(232, 93, 42, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.42);
+    }
     .btn-green {
-      background: var(--green);
+      background: linear-gradient(180deg, #248D5C 0%, #196B45 100%);
       color: #FFFFFF;
+      box-shadow:
+        0 10px 24px -10px rgba(30, 122, 80, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
     }
-    .btn-green:hover { background: var(--green-hover); }
-    .btn-outline-light {
-      background: rgba(255, 255, 255, 0.06);
+    .btn-green:hover { background: linear-gradient(180deg, #299964 0%, #155E3D 100%); }
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.08);
       color: #FFFFFF;
-      border-color: rgba(255, 255, 255, 0.28);
+      border-color: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
     }
-    .btn-outline-light:hover {
-      background: rgba(255, 255, 255, 0.14);
-      border-color: rgba(255, 255, 255, 0.5);
-    }
+    .btn-glass:hover { background: rgba(255, 255, 255, 0.15); border-color: rgba(255, 255, 255, 0.38); }
     .btn-soft-orange {
       background: var(--orange-soft);
       color: #A83A12;
-      border-color: rgba(232, 93, 42, 0.35);
+      border-color: rgba(232, 93, 42, 0.32);
     }
-    .btn-soft-orange:hover {
-      background: var(--orange);
-      color: #FFFFFF;
-      border-color: var(--orange);
-    }
+    .btn-soft-orange:hover { background: var(--orange); color: #FFFFFF; border-color: var(--orange); }
     .btn-soft-green {
       background: var(--green-soft);
-      color: var(--green);
-      border-color: rgba(31, 107, 78, 0.35);
+      color: var(--green-deep);
+      border-color: rgba(30, 122, 80, 0.3);
     }
-    .btn-soft-green:hover {
-      background: var(--green);
-      color: #FFFFFF;
-      border-color: var(--green);
-    }
-    .btn-sm {
-      min-height: 40px;
-      padding: 9px 16px;
-      font-size: 13px;
-    }
+    .btn-soft-green:hover { background: var(--green); color: #FFFFFF; border-color: var(--green); }
+    .btn-sm { min-height: 40px; padding: 8px 16px; font-size: 13px; border-radius: 11px; }
 
-    /* Header */
+    /* Translucent Glass Header */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(26, 32, 29, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-dark);
-      color: var(--text-light);
+      background: rgba(16, 21, 18, 0.78);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+      color: var(--ink-light);
     }
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      min-height: 68px;
+      min-height: 66px;
     }
     .brand {
       display: inline-flex;
@@ -166,15 +226,16 @@
       gap: 10px;
       font-family: var(--ff-head);
       font-weight: 800;
-      font-size: 15px;
-      letter-spacing: 0.02em;
+      font-size: 14px;
+      letter-spacing: 0.04em;
       white-space: nowrap;
     }
     .brand img {
-      width: 36px;
-      height: 36px;
+      width: 34px;
+      height: 34px;
       border-radius: 10px;
       object-fit: cover;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     .brand span { color: var(--orange); }
     .nav-links {
@@ -183,427 +244,588 @@
       gap: 24px;
       font-size: 14px;
       font-weight: 700;
-      color: var(--text-light-muted);
+      color: var(--ink-light-muted);
     }
+    .nav-links a { transition: color 160ms ease; }
     .nav-links a:hover { color: #FFFFFF; }
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
+    .header-right { display: flex; align-items: center; gap: 12px; }
     .header-phone {
       display: none;
       font-family: var(--ff-head);
       font-size: 13px;
       font-weight: 700;
-      color: var(--text-light);
+      color: var(--ink-light-muted);
       white-space: nowrap;
     }
-    .header-phone:hover { color: var(--orange); }
+    .header-phone:hover { color: #FFFFFF; }
 
-    /* Hero */
-    .hero {
-      background: var(--bg-dark);
-      color: var(--text-light);
-      padding: 48px 0 64px;
+    /* Flagship 3D Hero Stage */
+    .hero-stage {
+      position: relative;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(232, 93, 42, 0.24) 0%, transparent 44%),
+        radial-gradient(circle at 18% 76%, rgba(30, 122, 80, 0.34) 0%, transparent 50%),
+        linear-gradient(155deg, #1B3B2A 0%, #141C17 48%, #0E1310 100%);
+      color: var(--ink-light);
+      padding: 52px 0 80px;
+      overflow: hidden;
+      perspective: 1400px;
     }
+    .hero-grid-plane {
+      position: absolute;
+      inset: -12% -24%;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+      background-size: 56px 56px;
+      transform: perspective(900px) rotateX(60deg) translate3d(0, -10%, 0) scale(1.25);
+      transform-origin: center top;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72), transparent 80%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72), transparent 80%);
+      pointer-events: none;
+      will-change: transform;
+    }
+    .hero-orb {
+      position: absolute;
+      width: 380px;
+      height: 380px;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+      opacity: 0.45;
+      will-change: transform;
+    }
+    .hero-orb--green { top: -80px; left: -90px; background: #1E7A50; }
+    .hero-orb--orange { bottom: -100px; right: -60px; background: #E85D2A; }
+
     .hero-grid {
+      position: relative;
+      z-index: 2;
       display: grid;
       grid-template-columns: 1fr;
-      gap: 36px;
+      gap: 40px;
       align-items: center;
     }
-    .eyebrow {
+    .hero-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      background: rgba(31, 107, 78, 0.25);
-      border: 1px solid rgba(31, 107, 78, 0.55);
-      color: #CBEAD9;
+      border-radius: var(--r-pill);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       font-family: var(--ff-head);
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.03em;
+      color: #D9EFE3;
       margin-bottom: 18px;
     }
-    .hero h1 {
-      font-size: clamp(29px, 5vw, 44px);
+    .hero-pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4FE099;
+      box-shadow: 0 0 10px rgba(79, 224, 153, 0.85);
+    }
+    .hero-stage h1 {
+      font-size: clamp(30px, 5vw, 48px);
       font-weight: 900;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
       margin-bottom: 18px;
+      text-wrap: balance;
     }
     .hero-lead {
       font-size: 18px;
       line-height: 1.55;
-      color: var(--text-light-muted);
+      color: var(--ink-light-muted);
       margin-bottom: 26px;
       max-width: 540px;
     }
-    .hero-cta-group {
+    .hero-cta-row {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 16px;
     }
-    .hero-note {
+    .hero-meta {
       font-size: 14px;
+      color: var(--ink-light-muted);
       line-height: 1.45;
-      color: var(--text-light-muted);
     }
-    .hero-note strong { color: #FFFFFF; }
-    .hero-photo-wrap {
-      position: relative;
-      max-width: 420px;
+    .hero-meta strong { color: #FFFFFF; }
+
+    /* Interactive 3D Tilt Stage */
+    .tilt-stage {
+      perspective: 1200px;
+      max-width: 410px;
+      width: 100%;
       margin: 0 auto;
     }
-    .hero-photo {
+    .tilt-card {
+      position: relative;
+      border-radius: var(--r-lg);
+      transform-style: preserve-3d;
+      will-change: transform;
+      box-shadow:
+        0 34px 70px -18px rgba(0, 0, 0, 0.65),
+        0 0 0 1px rgba(255, 255, 255, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      background: #1B241F;
+    }
+    .tilt-photo {
       width: 100%;
       aspect-ratio: 4 / 5;
       object-fit: cover;
       object-position: top center;
-      border-radius: var(--radius-lg);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--r-lg);
     }
-    .hero-badge {
-      position: relative;
-      margin: -28px 16px 0;
-      background: var(--bg-dark-2);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
+    .tilt-glare {
+      position: absolute;
+      inset: 0;
+      border-radius: var(--r-lg);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 260ms ease;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.26) 0%, transparent 60%);
+    }
+    .tilt-card:hover .tilt-glare { opacity: 1; }
+    .float-chip {
+      position: absolute;
+      transform: translateZ(42px);
+      background: rgba(18, 24, 21, 0.80);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(18px) saturate(180%);
+      -webkit-backdrop-filter: blur(18px) saturate(180%);
+      border-radius: 16px;
+      padding: 12px 15px;
+      box-shadow: 0 18px 36px -10px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .float-chip--top {
+      top: 18px;
+      right: -10px;
+    }
+    .float-chip--bottom {
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      gap: 12px;
     }
-    .hero-badge b {
+    .float-chip b {
       display: block;
       font-family: var(--ff-head);
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 800;
       color: #FFFFFF;
       line-height: 1.2;
     }
-    .hero-badge span {
+    .float-chip span {
       display: block;
       font-size: 12px;
-      line-height: 1.35;
-      color: var(--text-light-muted);
+      line-height: 1.3;
+      color: var(--ink-light-muted);
       margin-top: 2px;
     }
 
     /* Sections */
-    .section {
-      padding: 64px 0;
+    .section { padding: 72px 0; position: relative; }
+    .section--linen { background: var(--bg-linen); color: var(--ink); }
+    .section--white { background: var(--bg-white); color: var(--ink); }
+    .section--dark {
+      background:
+        radial-gradient(circle at 12% 20%, rgba(30, 122, 80, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 88% 80%, rgba(232, 93, 42, 0.14) 0%, transparent 42%),
+        var(--bg-pine);
+      color: var(--ink-light);
     }
-    .section--white { background: var(--bg-white); }
-    .section--cream { background: var(--bg-cream); }
-    .section--dark { background: var(--bg-dark-2); color: var(--text-light); }
-    .section-head {
-      max-width: 680px;
-      margin-bottom: 36px;
-    }
-    .section-tag {
+    .section-head { max-width: 680px; margin-bottom: 36px; }
+    .kicker {
       display: inline-block;
       font-family: var(--ff-head);
       font-size: 12px;
       font-weight: 800;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--orange);
       margin-bottom: 8px;
     }
-    .section--dark .section-tag { color: #FF9F7A; }
+    .section--dark .kicker { color: #FFA27F; }
     .section-head h2 {
-      font-size: clamp(24px, 3.6vw, 34px);
+      font-size: clamp(25px, 3.8vw, 36px);
       font-weight: 900;
-      line-height: 1.2;
-      color: var(--text-dark);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
       margin-bottom: 10px;
+      text-wrap: balance;
     }
-    .section--dark .section-head h2 { color: #FFFFFF; }
-    .section-head p {
-      font-size: 17px;
-      color: var(--text-muted);
-    }
-    .section--dark .section-head p { color: var(--text-light-muted); }
+    .section-head p { font-size: 17px; color: var(--ink-muted); }
+    .section--dark .section-head p { color: var(--ink-light-muted); }
 
-    /* Grids */
+    /* Reveal animation: ALWAYS visible by default (even without JS or in sandboxed preview) */
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: opacity 0.55s var(--ease-out), transform 0.6s var(--ease-out);
+    }
+    .js-animate .reveal.will-reveal {
+      opacity: 0.01;
+      transform: translate3d(0, 18px, 0);
+    }
+    .js-animate .reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Tactile 3D Cards */
     .grid-2 { display: grid; grid-template-columns: 1fr; gap: 18px; }
     .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    .grid-4 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-
-    /* Cards */
-    .card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 24px;
+    .card-3d {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF7F2 100%);
+      border: 1px solid var(--line-light);
+      border-radius: var(--r-md);
+      padding: 26px;
+      box-shadow:
+        0 18px 36px -18px rgba(23, 29, 26, 0.16),
+        0 4px 10px -4px rgba(23, 29, 26, 0.06),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
     }
-    .section--white .card { background: var(--bg-cream); }
-    .card-num {
+    .card-3d:hover {
+      transform: translateY(-4px);
+      box-shadow:
+        0 26px 48px -20px rgba(23, 29, 26, 0.22),
+        0 6px 14px -4px rgba(23, 29, 26, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+    .card-3d h3 { font-size: 18px; font-weight: 800; line-height: 1.3; margin-bottom: 8px; }
+    .card-3d p { color: var(--ink-body); }
+    .card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #FDE8DE 0%, #FBD6C7 100%);
+      color: #A83A12;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: var(--orange-soft);
-      color: #A83A12;
-      font-family: var(--ff-head);
-      font-size: 14px;
-      font-weight: 800;
       margin-bottom: 14px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
     }
-    .card h3 {
-      font-size: 18px;
-      font-weight: 800;
-      line-height: 1.3;
-      color: var(--text-dark);
-      margin-bottom: 8px;
-    }
-    .card p { color: var(--text-body); }
 
-    /* Cases */
-    .case-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
+    /* Interactive Loss Calculator */
+    .calc-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      background: linear-gradient(160deg, #1E2922 0%, #131915 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--r-lg);
+      padding: 28px;
+      color: var(--ink-light);
+      box-shadow: 0 32px 64px -24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.14);
     }
-    .case-card img {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-      border-bottom: 1px solid var(--border-light);
-    }
-    .case-body {
-      padding: 20px;
+    .slider-group { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+    .slider-group:last-child { margin-bottom: 0; }
+    .slider-label {
       display: flex;
-      flex-direction: column;
-      gap: 10px;
-      flex: 1;
-    }
-    .case-meta {
-      display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .pill-green {
-      display: inline-flex;
-      align-items: center;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      background: var(--green-soft);
-      color: var(--green);
-      font-family: var(--ff-head);
-      font-size: 12px;
-      font-weight: 800;
-    }
-    .pill-orange {
-      display: inline-flex;
-      align-items: center;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      background: var(--orange-soft);
-      color: #A83A12;
-      font-family: var(--ff-head);
-      font-size: 12px;
-      font-weight: 800;
-    }
-    .case-body h3 {
-      font-size: 18px;
-      font-weight: 800;
-      line-height: 1.3;
-      color: var(--text-dark);
-    }
-    .case-result {
-      font-family: var(--ff-head);
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--green);
-      line-height: 1.35;
-    }
-    .case-points {
+      align-items: baseline;
+      gap: 10px;
       font-size: 14px;
-      line-height: 1.5;
-      color: var(--text-body);
+      color: var(--ink-light-muted);
     }
-    .case-points li {
+    .slider-label strong {
+      font-family: var(--ff-head);
+      font-size: 16px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: var(--r-pill);
+      background: rgba(255, 255, 255, 0.14);
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 3px solid var(--orange);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      transition: transform 140ms var(--ease-out);
+    }
+    input[type="range"]::-webkit-slider-thumb:active { transform: scale(1.16); }
+    input[type="range"]::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 3px solid var(--orange);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+    .calc-result {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--r-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .calc-big {
+      font-family: var(--ff-head);
+      font-size: clamp(30px, 5vw, 42px);
+      font-weight: 900;
+      color: #FFAB88;
+      line-height: 1.1;
+    }
+    .calc-sub { font-size: 14px; color: var(--ink-light-muted); line-height: 1.45; }
+    .calc-mini-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .calc-mini b {
+      display: block;
+      font-family: var(--ff-head);
+      font-size: 17px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .calc-mini span { font-size: 12px; color: var(--ink-light-muted); }
+
+    /* Interactive Segmented Case Switcher */
+    .segmented {
       position: relative;
-      padding-left: 16px;
-      margin-bottom: 4px;
+      display: inline-grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 4px;
+      border-radius: var(--r-pill);
+      background: #EAE5DC;
+      border: 1px solid rgba(23, 29, 26, 0.08);
+      margin-bottom: 24px;
+      width: 100%;
+      max-width: 520px;
     }
-    .case-points li::before {
+    .seg-thumb {
+      position: absolute;
+      top: 4px;
+      left: 4px;
+      bottom: 4px;
+      width: calc((100% - 8px) / 3);
+      border-radius: var(--r-pill);
+      background: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(23, 29, 26, 0.12), inset 0 1px 0 rgba(255, 255, 255, 1);
+      transition: transform 320ms var(--ease-out);
+      pointer-events: none;
+    }
+    .seg-btn {
+      position: relative;
+      z-index: 1;
+      border: 0;
+      background: transparent;
+      padding: 10px 8px;
+      border-radius: var(--r-pill);
+      font-family: var(--ff-head);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: color 200ms ease;
+    }
+    .seg-btn[aria-selected="true"] { color: var(--ink); }
+    .case-stage {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF7F2 100%);
+      border: 1px solid var(--line-light);
+      border-radius: var(--r-lg);
+      padding: 20px;
+      box-shadow: 0 24px 50px -24px rgba(23, 29, 26, 0.2), inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+    .case-panel {
+      display: none;
+      animation: fadeCross 340ms var(--ease-out);
+    }
+    .case-panel.active { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+    @keyframes fadeCross {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .case-img-wrap {
+      border-radius: var(--r-md);
+      overflow: hidden;
+      border: 1px solid var(--line-light);
+      box-shadow: 0 16px 32px -14px rgba(23, 29, 26, 0.18);
+    }
+    .case-img-wrap img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+    .case-details { display: flex; flex-direction: column; gap: 12px; }
+    .case-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: var(--r-pill);
+      font-family: var(--ff-head);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .pill-green { background: var(--green-soft); color: var(--green-deep); }
+    .pill-orange { background: var(--orange-soft); color: #A83A12; }
+    .case-details h3 { font-size: clamp(22px, 3vw, 28px); font-weight: 900; line-height: 1.2; }
+    .case-growth {
+      font-family: var(--ff-head);
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--green);
+    }
+    .case-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    .case-list li::before {
       content: "";
       position: absolute;
       left: 0;
       top: 9px;
-      width: 6px;
-      height: 6px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: var(--orange);
     }
-    .cases-footer {
-      margin-top: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-    }
+    .case-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
 
     /* Method */
-    .method-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: start;
-    }
-    .step-item {
+    .method-grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: start; }
+    .step-row {
       display: flex;
       gap: 16px;
       align-items: flex-start;
       padding: 18px 0;
-      border-top: 1px solid var(--border-dark);
+      border-top: 1px solid var(--line-dark);
     }
-    .step-item:first-child { border-top: 0; padding-top: 0; }
-    .step-badge {
+    .step-row:first-child { border-top: 0; padding-top: 0; }
+    .step-num {
       flex-shrink: 0;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: var(--green);
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #248D5C 0%, #165D3C 100%);
       color: #FFFFFF;
       font-family: var(--ff-head);
       font-weight: 800;
-      font-size: 14px;
+      font-size: 15px;
       display: flex;
       align-items: center;
       justify-content: center;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
     }
-    .step-item h3 {
-      font-size: 18px;
-      font-weight: 800;
-      color: #FFFFFF;
-      margin-bottom: 6px;
-    }
-    .step-item p {
-      color: var(--text-light-muted);
-      font-size: 15px;
-    }
-    .summary-panel {
-      background: var(--bg-dark);
-      border: 1px solid var(--border-dark);
-      border-radius: var(--radius-lg);
-      padding: 26px;
-    }
-    .summary-panel h3 {
-      font-size: 20px;
-      font-weight: 800;
-      color: #FFFFFF;
-      margin-bottom: 14px;
-    }
-    .summary-list li {
-      padding: 10px 0;
-      border-top: 1px solid var(--border-dark);
-      color: var(--text-light);
-      font-size: 15px;
-    }
-    .summary-list li:first-child { border-top: 0; padding-top: 0; }
-    .summary-quote {
-      margin-top: 18px;
-      padding: 16px;
-      border-radius: var(--radius-md);
+    .step-row h3 { font-size: 18px; font-weight: 800; color: #FFFFFF; margin-bottom: 6px; }
+    .step-row p { color: var(--ink-light-muted); font-size: 15px; }
+    .glass-panel {
       background: rgba(255, 255, 255, 0.05);
-      border-left: 3px solid var(--orange);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-radius: var(--r-lg);
+      padding: 26px;
+      box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+    .glass-panel h3 { font-size: 20px; font-weight: 800; color: #FFFFFF; margin-bottom: 14px; }
+    .glass-list li {
+      padding: 10px 0;
+      border-top: 1px solid var(--line-dark);
+      color: var(--ink-light);
+      font-size: 15px;
+    }
+    .glass-list li:first-child { border-top: 0; padding-top: 0; }
+    .quote-strip {
+      margin-top: 18px;
+      padding: 15px 16px;
+      border-radius: 14px;
+      background: rgba(232, 93, 42, 0.12);
+      border: 1px solid rgba(232, 93, 42, 0.32);
       font-size: 14px;
       line-height: 1.5;
-      color: var(--text-light-muted);
+      color: var(--ink-light);
     }
-    .summary-quote strong { color: #FFFFFF; }
+
+    /* Funnel selector & Cards */
+    .channel-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .channel-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF7F2 100%);
+      border: 1px solid var(--line-light);
+      border-radius: var(--r-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 14px 30px -18px rgba(23, 29, 26, 0.15), inset 0 1px 0 rgba(255, 255, 255, 1);
+      transition: transform 220ms var(--ease-out);
+    }
+    .channel-card:hover { transform: translateY(-3px); }
+    .channel-card h3 { font-size: 18px; font-weight: 800; color: var(--ink); }
+    .channel-card p { font-size: 14px; color: var(--ink-muted); flex: 1; }
+    .channel-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 
     /* Articles */
     .article-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF7F2 100%);
+      border: 1px solid var(--line-light);
+      border-radius: var(--r-lg);
       padding: 26px;
       display: flex;
       flex-direction: column;
       gap: 14px;
+      box-shadow: 0 18px 34px -18px rgba(23, 29, 26, 0.14), inset 0 1px 0 rgba(255, 255, 255, 1);
     }
-    .article-card h3 {
-      font-size: 20px;
-      font-weight: 800;
-      line-height: 1.3;
-      color: var(--text-dark);
-    }
-    .article-card p {
-      color: var(--text-body);
-      flex: 1;
-    }
+    .article-card h3 { font-size: 20px; font-weight: 800; line-height: 1.3; }
+    .article-card p { color: var(--ink-body); flex: 1; }
 
-    /* Funnel / Channels */
-    .channel-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .channel-card h3 {
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--text-dark);
-    }
-    .channel-card p {
-      font-size: 14px;
-      color: var(--text-muted);
-      flex: 1;
-    }
-    .channel-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 4px;
-    }
-
-    /* CTA + Form */
-    .cta-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: start;
-    }
-    .cta-points li {
-      padding: 10px 0 10px 26px;
+    /* CTA Form */
+    .cta-grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: start; }
+    .cta-list li {
       position: relative;
-      border-top: 1px solid var(--border-dark);
-      color: var(--text-light);
+      padding: 10px 0 10px 26px;
+      border-top: 1px solid var(--line-dark);
+      color: var(--ink-light);
+      font-size: 15px;
     }
-    .cta-points li:first-child { border-top: 0; }
-    .cta-points li::before {
+    .cta-list li:first-child { border-top: 0; }
+    .cta-list li::before {
       content: "✓";
       position: absolute;
       left: 0;
       top: 10px;
-      color: #6CE0A9;
+      color: #5BE3A0;
       font-weight: 900;
     }
-    .form-box {
-      background: var(--bg-dark);
-      border: 1px solid var(--border-dark);
-      border-radius: var(--radius-lg);
+    .form-card {
+      background: rgba(14, 19, 16, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-radius: var(--r-lg);
       padding: 26px;
+      box-shadow: 0 28px 54px -20px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.15);
     }
     .field { margin-bottom: 14px; }
     .field label {
@@ -611,38 +833,32 @@
       font-family: var(--ff-head);
       font-size: 13px;
       font-weight: 700;
-      color: var(--text-light);
+      color: var(--ink-light);
       margin-bottom: 6px;
     }
     .field input, .field textarea {
       width: 100%;
       padding: 12px 14px;
-      border-radius: var(--radius-sm);
+      border-radius: 12px;
       border: 1px solid rgba(255, 255, 255, 0.2);
       background: rgba(255, 255, 255, 0.06);
       color: #FFFFFF;
       font-family: var(--ff-body);
       font-size: 15px;
     }
-    .field input:focus, .field textarea:focus {
-      outline: 2px solid var(--orange);
-      border-color: var(--orange);
-    }
-    .field input::placeholder, .field textarea::placeholder {
-      color: rgba(244, 241, 236, 0.45);
-    }
+    .field input::placeholder, .field textarea::placeholder { color: rgba(246, 243, 238, 0.45); }
     .form-status {
       margin-top: 12px;
       font-size: 14px;
       padding: 12px 14px;
-      border-radius: var(--radius-sm);
+      border-radius: 12px;
       display: none;
     }
     .form-status.ok {
       display: block;
-      background: rgba(31, 107, 78, 0.35);
+      background: rgba(30, 122, 80, 0.35);
       color: #DDF7E8;
-      border: 1px solid rgba(108, 224, 169, 0.45);
+      border: 1px solid rgba(91, 227, 160, 0.45);
     }
     .form-status.err {
       display: block;
@@ -653,121 +869,98 @@
     .form-hint {
       margin-top: 12px;
       font-size: 13px;
-      color: var(--text-light-muted);
       line-height: 1.45;
+      color: var(--ink-light-muted);
     }
-    .form-hint a {
-      color: #FFB699;
-      text-decoration: underline;
-    }
+    .form-hint a { color: #FFB699; text-decoration: underline; }
 
     /* Footer */
     .site-footer {
       background: var(--bg-footer);
-      color: var(--text-light-muted);
-      padding: 48px 0 92px;
+      color: var(--ink-light-muted);
+      padding: 48px 0 96px;
       font-size: 14px;
     }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      margin-bottom: 28px;
-    }
-    .footer-col h4 {
-      font-size: 14px;
-      font-weight: 800;
-      color: #FFFFFF;
-      margin-bottom: 12px;
-    }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-bottom: 28px; }
+    .footer-col h4 { font-size: 14px; font-weight: 800; color: #FFFFFF; margin-bottom: 12px; }
     .footer-col li { margin-bottom: 8px; }
     .footer-col a:hover { color: #FFFFFF; }
     .footer-bottom {
       padding-top: 20px;
-      border-top: 1px solid var(--border-dark);
+      border-top: 1px solid var(--line-dark);
       display: flex;
       flex-direction: column;
       gap: 6px;
       font-size: 13px;
     }
 
-    /* Compact mobile bottom bar */
+    /* Compact Mobile Glass Bottom Bar */
     .mobile-bar {
       position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
+      left: 10px;
+      right: 10px;
+      bottom: calc(10px + env(safe-area-inset-bottom));
       z-index: 45;
-      background: rgba(20, 24, 22, 0.96);
-      backdrop-filter: blur(12px);
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      padding: 8px;
+      border-radius: 20px;
+      background: rgba(16, 21, 18, 0.84);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.65);
       display: grid;
       grid-template-columns: 1.35fr 1fr 1fr;
       gap: 8px;
     }
-    .mobile-bar .btn {
-      min-height: 44px;
-      padding: 8px 10px;
-      font-size: 13px;
-    }
+    .mobile-bar .btn { min-height: 44px; padding: 8px 10px; font-size: 13px; border-radius: 13px; }
 
-    /* Modal */
+    /* Modal Sheet */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 60;
-      background: rgba(12, 16, 14, 0.72);
-      display: none;
+      background: rgba(8, 12, 10, 0.62);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
       align-items: center;
       justify-content: center;
       padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 260ms var(--ease-out);
     }
-    .modal-backdrop.open { display: flex; }
+    .modal-backdrop.open { opacity: 1; pointer-events: auto; }
     .modal-box {
       width: 100%;
       max-width: 640px;
-      max-height: 88vh;
+      max-height: 86vh;
       overflow-y: auto;
       background: var(--bg-white);
-      color: var(--text-body);
-      border-radius: var(--radius-lg);
+      color: var(--ink-body);
+      border-radius: 24px;
       padding: 28px;
-      position: relative;
+      box-shadow: 0 36px 80px -20px rgba(0, 0, 0, 0.55);
+      transform: translateY(20px) scale(0.96);
+      transition: transform 320ms var(--ease-out);
     }
+    .modal-backdrop.open .modal-box { transform: translateY(0) scale(1); }
     .modal-close {
-      position: sticky;
-      top: 0;
       float: right;
-      border: 1px solid var(--border-light);
-      background: var(--bg-cream);
-      color: var(--text-dark);
-      border-radius: 10px;
-      width: 36px;
-      height: 36px;
+      border: 1px solid var(--line-light);
+      background: var(--bg-linen);
+      color: var(--ink);
+      border-radius: 12px;
+      width: 38px;
+      height: 38px;
       font-size: 20px;
       line-height: 1;
       cursor: pointer;
     }
-    .modal-box h3 {
-      font-size: 22px;
-      font-weight: 900;
-      color: var(--text-dark);
-      margin-bottom: 12px;
-      padding-right: 44px;
-    }
-    .modal-box h4 {
-      font-size: 16px;
-      font-weight: 800;
-      color: var(--text-dark);
-      margin: 18px 0 8px;
-    }
+    .modal-box h3 { font-size: 22px; font-weight: 900; color: var(--ink); margin-bottom: 12px; padding-right: 46px; }
+    .modal-box h4 { font-size: 16px; font-weight: 800; color: var(--ink); margin: 18px 0 8px; }
     .modal-box p { margin-bottom: 10px; }
-    .modal-box li {
-      position: relative;
-      padding-left: 18px;
-      margin-bottom: 8px;
-    }
+    .modal-box li { position: relative; padding-left: 18px; margin-bottom: 8px; }
     .modal-box li::before {
       content: "";
       position: absolute;
@@ -781,30 +974,43 @@
     .modal-quote {
       margin: 14px 0;
       padding: 14px 16px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-cream);
+      border-radius: 14px;
+      background: var(--bg-linen);
       border-left: 3px solid var(--orange);
       font-size: 15px;
-      color: var(--text-dark);
+      color: var(--ink);
     }
 
     @media (min-width: 768px) {
       .nav-links { display: flex; }
       .header-phone { display: inline-flex; }
-      .hero { padding: 64px 0 84px; }
-      .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 48px; }
-      .hero-photo-wrap { margin: 0 0 0 auto; }
+      .hero-stage { padding: 72px 0 96px; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 52px; }
+      .tilt-stage { margin: 0 0 0 auto; }
       .grid-2 { grid-template-columns: repeat(2, 1fr); }
       .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .calc-shell { grid-template-columns: 1.15fr 0.85fr; gap: 36px; padding: 36px; }
+      .case-panel.active { grid-template-columns: 0.9fr 1.1fr; gap: 32px; padding: 12px; }
       .method-grid { grid-template-columns: 1.1fr 0.9fr; gap: 36px; }
+      .channel-grid { grid-template-columns: repeat(2, 1fr); }
       .cta-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
       .footer-grid { grid-template-columns: 1.3fr 1fr 1fr 1.1fr; }
       .site-footer { padding-bottom: 48px; }
       .mobile-bar { display: none; }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-grid-plane, .hero-orb, .tilt-card, .reveal, .seg-thumb, .modal-box, .page-shell {
+        transition: opacity 0.2s ease !important;
+        transform: none !important;
+      }
+      .reveal { opacity: 1; }
+    }
   </style>
 </head>
 <body>
+<div class="page-shell">
 
 <header class="site-header">
   <div class="container header-inner">
@@ -812,171 +1018,268 @@
       <img src="images/logo.png" alt="Логотип ПАНКОВ SYSTEM">
       ПАНКОВ <span>SYSTEM</span>
     </a>
-    <nav class="nav-links" aria-label="Навигация по сайту">
-      <a href="#problems">Проблемы</a>
+    <nav class="nav-links" aria-label="Навигация">
+      <a href="#calculator">Калькулятор</a>
       <a href="#cases">Кейсы</a>
       <a href="#method">Метод</a>
-      <a href="#articles">Материалы</a>
-      <a href="#channels">Каналы</a>
+      <a href="#channels">Боты</a>
+      <a href="#articles">Разборы</a>
     </nav>
-    <div class="header-actions">
+    <div class="header-right">
       <a href="tel:+79174178388" class="header-phone">+7 917 417-83-88</a>
-      <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Запись на 30 мин</a>
+      <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Запись 30 мин</a>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="hero">
+  <section class="hero-stage">
+    <div class="hero-grid-plane" id="hero-grid-plane" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb--green" id="hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb--orange" id="hero-orb-2" aria-hidden="true"></div>
+
     <div class="container hero-grid">
       <div>
-        <div class="eyebrow">Для частных косметологов и владельцев студий</div>
-        <h1>Запись на 3 недели вперед без выгорания и хаоса в блокноте</h1>
-        <p class="hero-lead">Бизнес-наставник Валерий Панков: помогаю навести порядок в записи, подключить CRM, вернуть спящую базу и спокойно поднять прайс через понятную систему.</p>
-        <div class="hero-cta-group">
-          <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Выбрать окно в DIKIDI (30 мин)</a>
-          <a href="#channels" class="btn btn-outline-light">Забрать план в боте</a>
+        <div class="hero-pill">
+          <span class="hero-pill-dot" aria-hidden="true"></span>
+          Для частных косметологов и владельцев студий
         </div>
-        <p class="hero-note"><strong>Бесплатная 30-минутная диагностика</strong> онлайн (Zoom или Telegram). График: <strong>Пн-Чт 14:00-20:00 Уфа</strong> (12:00-18:00 МСК).</p>
+        <h1>Запись на 3 недели вперед без выгорания и хаоса в блокноте</h1>
+        <p class="hero-lead">Бизнес-наставник Валерий Панков: помогаю оцифровать кабинет, настроить CRM, вернуть спящую базу и спокойно поднять прайс через понятную систему.</p>
+        <div class="hero-cta-row">
+          <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Выбрать окно в DIKIDI (30 мин)</a>
+          <a href="#channels" class="btn btn-glass">Забрать план в боте</a>
+        </div>
+        <p class="hero-meta"><strong>Бесплатная 30-минутная диагностика</strong> онлайн (Zoom или Telegram). График: <strong>Пн-Чт 14:00-20:00 Уфа</strong> (12:00-18:00 МСК).</p>
       </div>
-      <div class="hero-photo-wrap">
-        <img src="images/valery-pankov.jpg" alt="Валерий Панков, бизнес-наставник для косметологов" class="hero-photo">
-        <div class="hero-badge">
-          <div>
-            <b>до 1 млн ₽/мес</b>
-            <span>масштаб бьюти-бизнеса (пик по CRM 852 000 ₽)</span>
+
+      <div class="tilt-stage">
+        <div class="tilt-card" id="hero-tilt-card">
+          <img src="images/valery-pankov.jpg" alt="Валерий Панков, бизнес-наставник для косметологов" class="tilt-photo">
+          <div class="tilt-glare" id="hero-glare" aria-hidden="true"></div>
+          <div class="float-chip float-chip--top">
+            <b class="tnum">4-8 недель</b>
+            <span>сроки реальных кейсов</span>
           </div>
-          <div>
-            <b>4-8 недель</b>
-            <span>сроки реальных кейсов клиентов</span>
+          <div class="float-chip float-chip--bottom">
+            <div>
+              <b class="tnum">до 1 млн ₽</b>
+              <span>масштаб бьюти-бизнеса</span>
+            </div>
+            <div>
+              <b class="tnum">852 000 ₽</b>
+              <span>пик выручки по CRM</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="problems" class="section section--cream">
+  <section id="problems" class="section section--linen">
     <div class="container">
-      <div class="section-head">
-        <span class="section-tag">Узкие места</span>
+      <div class="section-head reveal">
+        <span class="kicker">Узкие места</span>
         <h2>Почему сильные мастера упираются в потолок дохода</h2>
-        <p>Когда все держится только на руках и личной памяти, рост выручки превращается в работу без выходных.</p>
+        <p>Когда вся запись и возврат клиентов держатся на памяти, рост выручки превращается в работу без выходных.</p>
       </div>
       <div class="grid-2">
-        <div class="card">
-          <div class="card-num">01</div>
-          <h3>Выгорание и работа 6 дней в неделю</h3>
+        <div class="card-3d reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Работа 6 дней в неделю</h3>
           <p>График забит мелкими окнами, сообщения копятся поздно вечером, а чистый остаток денег не соответствует усталости.</p>
         </div>
-        <div class="card">
-          <div class="card-num">02</div>
+        <div class="card-3d reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+          </div>
           <h3>Хаос в записях и неявки</h3>
-          <p>Блокнот и переписки в мессенджерах не напоминают клиентам о визите, не считают загрузку и не возвращают тех, кто пропал.</p>
+          <p>Блокнот и чаты не напоминают клиентам о визите, не считают загрузку и не возвращают тех, кто выпал из графика.</p>
         </div>
-        <div class="card">
-          <div class="card-num">03</div>
+        <div class="card-3d reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
           <h3>Страх поднимать прайс</h3>
           <p>Кажется, что при повышении цены на 15-20% клиенты уйдут к соседям, хотя себестоимость времени и материалов растет.</p>
         </div>
-        <div class="card">
-          <div class="card-num">04</div>
-          <h3>Нет системного возврата базы</h3>
-          <p>Постоянные поиски новых клиентов забирают силы и деньги, пока десятки лояльных людей просто забыли записаться повторно.</p>
+        <div class="card-3d reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+          </div>
+          <h3>Нет возврата спящей базы</h3>
+          <p>Постоянные поиски новых клиентов забирают силы и деньги, пока десятки лояльных людей просто забыли записаться снова.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="cases" class="section section--white">
+  <section id="calculator" class="section section--white">
     <div class="container">
-      <div class="section-head">
-        <span class="section-tag">Реальные кейсы</span>
-        <h2>Результаты внедрения системы за 4, 6 и 8 недель</h2>
-        <p>Проверенные истории из открытого альбома ВКонтакте с конкретной точкой А, шагами и сроками.</p>
+      <div class="section-head reveal">
+        <span class="kicker">Интерактивный расчет</span>
+        <h2>Сколько денег кабинет теряет на пустых окнах каждый месяц</h2>
+        <p>Подвигайте ползунки под свой график: расчет сразу покажет масштаб потерь на неявках и потерянных повторных визитах.</p>
       </div>
-      <div class="grid-3">
-        <article class="case-card">
-          <img src="assets/case-nadezhda.jpg" alt="Кейс Надежды, студия My Masters, Уфа, 8 недель" loading="lazy">
-          <div class="case-body">
-            <div class="case-meta">
-              <span class="pill-green">Срок: 8 недель</span>
-              <span class="pill-orange">Студия</span>
+      <div class="calc-shell reveal">
+        <div>
+          <div class="slider-group">
+            <div class="slider-label">
+              <label for="calc-clients">Клиентов в неделю</label>
+              <strong class="tnum" id="val-clients">15 чел.</strong>
+            </div>
+            <input id="calc-clients" type="range" min="5" max="45" value="15" step="1">
+          </div>
+          <div class="slider-group">
+            <div class="slider-label">
+              <label for="calc-ticket">Средний чек визита</label>
+              <strong class="tnum" id="val-ticket">3 500 ₽</strong>
+            </div>
+            <input id="calc-ticket" type="range" min="1500" max="12000" value="3500" step="500">
+          </div>
+          <div class="slider-group">
+            <div class="slider-label">
+              <label for="calc-loss">Неявки и забытые повторные записи</label>
+              <strong class="tnum" id="val-loss">20%</strong>
+            </div>
+            <input id="calc-loss" type="range" min="5" max="45" value="20" step="1">
+          </div>
+        </div>
+        <div class="calc-result">
+          <div>
+            <p class="calc-sub">Ориентировочные потери выручки в месяц</p>
+            <div class="calc-big tnum" id="calc-lost-month">42 000 ₽</div>
+          </div>
+          <div class="calc-mini-grid">
+            <div class="calc-mini">
+              <b class="tnum" id="calc-current-month">210 000 ₽</b>
+              <span>текущая выручка / мес</span>
+            </div>
+            <div class="calc-mini">
+              <b class="tnum" id="calc-year">504 000 ₽</b>
+              <span>потери за год</span>
+            </div>
+          </div>
+          <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">Разобрать эти цифры на 30-минутке</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="section section--linen">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Реальные кейсы</span>
+        <h2>Результаты внедрения системы за 4, 6 и 8 недель</h2>
+        <p>Переключайте истории ниже: у каждой указаны точка А, конкретные шаги и срок. Все оригиналы открыты в альбоме ВКонтакте.</p>
+      </div>
+
+      <div class="segmented" role="tablist" aria-label="Выбор кейса">
+        <div class="seg-thumb" id="case-thumb" aria-hidden="true"></div>
+        <button type="button" class="seg-btn" role="tab" aria-selected="true" data-case="0">Надежда · 8 нед</button>
+        <button type="button" class="seg-btn" role="tab" aria-selected="false" data-case="1">Светлана · 6 нед</button>
+        <button type="button" class="seg-btn" role="tab" aria-selected="false" data-case="2">Елена · 4 нед</button>
+      </div>
+
+      <div class="case-stage reveal">
+        <div class="case-panel active" data-case-panel="0" role="tabpanel">
+          <div class="case-img-wrap">
+            <img src="assets/case-nadezhda.jpg" alt="Кейс Надежды, студия My Masters, Уфа, 8 недель">
+          </div>
+          <div class="case-details">
+            <div class="case-tags">
+              <span class="pill pill-green">Срок: 8 недель</span>
+              <span class="pill pill-orange">Студия · Уфа</span>
             </div>
             <h3>Надежда, My Masters (Уфа)</h3>
-            <p class="case-result">~50 000 ₽ -> до 120 000 ₽/мес</p>
-            <ul class="case-points">
-              <li>Было: 6 дней в неделю и хаос в процессах</li>
-              <li>Сделали: дорожную карту, оцифровку и ИИ для рутины</li>
-              <li>Стало: рост дохода и график с выходными</li>
+            <p class="case-growth tnum">~50 000 ₽ -> до 120 000 ₽/мес</p>
+            <ul class="case-list">
+              <li><strong>Точка А:</strong> работа 6 дней в неделю, доход около 50 000 ₽, хаос в процессах.</li>
+              <li><strong>Что сделали:</strong> собрали дорожную карту студии, оцифровали процессы и подключили ИИ для рутинных задач.</li>
+              <li><strong>Точка Б:</strong> доход до 120 000 ₽/мес и нормальный график с выходными.</li>
             </ul>
+            <div class="case-links">
+              <a href="https://vk.ru/album-234869084_311039054" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Альбом кейсов ВК</a>
+              <a href="https://vk.ru/topic-234869084_69357026" target="_blank" rel="noopener noreferrer" class="btn btn-soft-orange btn-sm">Отзывы ВК</a>
+            </div>
           </div>
-        </article>
+        </div>
 
-        <article class="case-card">
-          <img src="assets/case-svetlana.jpg" alt="Кейс Светланы, косметолог, Казань, 6 недель" loading="lazy">
-          <div class="case-body">
-            <div class="case-meta">
-              <span class="pill-green">Срок: 6 недель</span>
-              <span class="pill-orange">Частный мастер</span>
+        <div class="case-panel" data-case-panel="1" role="tabpanel">
+          <div class="case-img-wrap">
+            <img src="assets/case-svetlana.jpg" alt="Кейс Светланы Мингазовой, Казань, 6 недель" loading="lazy">
+          </div>
+          <div class="case-details">
+            <div class="case-tags">
+              <span class="pill pill-green">Срок: 6 недель</span>
+              <span class="pill pill-orange">Частный мастер · Казань</span>
             </div>
             <h3>Светлана Мингазова (Казань)</h3>
-            <p class="case-result">~75 000 ₽ -> до 145 000 ₽/мес</p>
-            <ul class="case-points">
-              <li>Было: без выходных и усталость от соцсетей</li>
-              <li>Сделали: пересчет прайса, автонапоминания, ИИ для постов</li>
-              <li>Стало: 4 рабочих дня в неделю, 16 из 18 постоянных остались</li>
+            <p class="case-growth tnum">~75 000 ₽ -> до 145 000 ₽/мес</p>
+            <ul class="case-list">
+              <li><strong>Точка А:</strong> без выходных, усталость от соцсетей, потолок около 75 000 ₽/мес.</li>
+              <li><strong>Что сделали:</strong> пересчитали прайс и стоимость часа, настроили автонапоминания и ИИ для постов.</li>
+              <li><strong>Точка Б:</strong> доход до 145 000 ₽/мес, 4 рабочих дня в неделю, 16 из 18 постоянных клиентов остались после +20% к прайсу.</li>
             </ul>
+            <div class="case-links">
+              <a href="https://vk.ru/album-234869084_311039054" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Альбом кейсов ВК</a>
+              <a href="https://vk.ru/topic-234869084_69357026" target="_blank" rel="noopener noreferrer" class="btn btn-soft-orange btn-sm">Отзывы ВК</a>
+            </div>
           </div>
-        </article>
+        </div>
 
-        <article class="case-card">
-          <img src="assets/case-elena.jpg" alt="Кейс Елены, косметолог, Самара, 4 недели" loading="lazy">
-          <div class="case-body">
-            <div class="case-meta">
-              <span class="pill-green">Срок: 4 недели</span>
-              <span class="pill-orange">Частный мастер</span>
+        <div class="case-panel" data-case-panel="2" role="tabpanel">
+          <div class="case-img-wrap">
+            <img src="assets/case-elena.jpg" alt="Кейс Елены Соколовой, Самара, 4 недели" loading="lazy">
+          </div>
+          <div class="case-details">
+            <div class="case-tags">
+              <span class="pill pill-green">Срок: 4 недели</span>
+              <span class="pill pill-orange">Частный мастер · Самара</span>
             </div>
             <h3>Елена Соколова (Самара)</h3>
-            <p class="case-result">40-65 000 ₽ -> до 115 000 ₽/мес</p>
-            <ul class="case-points">
-              <li>Было: запись в блокноте и скачки дохода</li>
-              <li>Сделали: DIKIDI за вечер, скрипты общения, возврат базы</li>
-              <li>Стало: запись на 3 недели вперед</li>
+            <p class="case-growth tnum">40-65 000 ₽ -> до 115 000 ₽/мес</p>
+            <ul class="case-list">
+              <li><strong>Точка А:</strong> запись в блокноте, доход скачет 40-65 000 ₽, страх спокойно предлагать регулярный уход.</li>
+              <li><strong>Что сделали:</strong> перенесли базу в DIKIDI за один вечер, внедрили скрипты общения и вернули 5 из 12 спящих клиентов.</li>
+              <li><strong>Точка Б:</strong> доход до 115 000 ₽/мес чистыми и запись на 3 недели вперед.</li>
             </ul>
+            <div class="case-links">
+              <a href="https://vk.ru/album-234869084_311039054" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Альбом кейсов ВК</a>
+              <a href="https://vk.ru/topic-234869084_69357026" target="_blank" rel="noopener noreferrer" class="btn btn-soft-orange btn-sm">Отзывы ВК</a>
+            </div>
           </div>
-        </article>
-      </div>
-      <div class="cases-footer">
-        <a href="https://vk.ru/album-234869084_311039054" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Смотреть альбом кейсов ВК</a>
-        <a href="https://vk.ru/topic-234869084_69357026" target="_blank" rel="noopener noreferrer" class="btn btn-soft-orange btn-sm">Читать отзывы ВК</a>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="method" class="section section--dark">
     <div class="container method-grid">
-      <div>
+      <div class="reveal">
         <div class="section-head">
-          <span class="section-tag">Инженерный подход</span>
-          <h2>Бизнес кабинета работает как понятный механизм</h2>
-          <p>Я не обучаю техникам работы с кожей. Моя зона ответственности: цифры, CRM, возврат базы, спокойный сервис и выход из операционной рутины.</p>
+          <span class="kicker">Инженерный подход</span>
+          <h2>Кабинет работает как предсказуемый механизм</h2>
+          <p>Я не обучаю техникам работы с кожей. Моя задача: цифры, CRM, возврат базы, спокойный сервис и выход из операционной рутины.</p>
         </div>
-        <div class="step-item">
-          <div class="step-badge">1</div>
+        <div class="step-row">
+          <div class="step-num">1</div>
           <div>
             <h3>Диагностика цифр и потерь</h3>
-            <p>Считаем стоимость рабочего часа, находим, где утекают деньги на пустых окнах, неявках и заниженном прайсе.</p>
+            <p>Считаем стоимость рабочего часа, находим утечки выручки на пустых окнах, неявках и заниженном прайсе.</p>
           </div>
         </div>
-        <div class="step-item">
-          <div class="step-badge">2</div>
+        <div class="step-row">
+          <div class="step-num">2</div>
           <div>
-            <h3>Система мягкого общения и удержания</h3>
-            <p>Внедряем понятные скрипты записи, работы с листом ожидания и возврата спящей базы без скидок и давления.</p>
+            <h3>Спокойное общение и удержание</h3>
+            <p>Внедряем понятные скрипты записи, листа ожидания и возврата спящей базы без скидок и давления.</p>
           </div>
         </div>
-        <div class="step-item">
-          <div class="step-badge">3</div>
+        <div class="step-row">
+          <div class="step-num">3</div>
           <div>
             <h3>CRM, автонапоминания и ИИ-помощники</h3>
             <p>Переносим базу в DIKIDI или удобную CRM, включаем автонапоминания и снимаем рутину контента и переписок.</p>
@@ -984,88 +1287,60 @@
         </div>
       </div>
 
-      <aside class="summary-panel">
+      <aside class="glass-panel reveal">
         <h3>Что вы получаете в системе</h3>
-        <ul class="summary-list">
+        <ul class="glass-list">
           <li><strong>Понятный график</strong> с выходными вместо работы 6-7 дней в неделю</li>
-          <li><strong>Прозрачная экономика</strong>: видно выручку, загрузку и реальную прибыль по дням</li>
+          <li><strong>Прозрачная экономика:</strong> выручка, загрузка и прибыль видны по дням</li>
           <li><strong>Плотная запись на 3 недели</strong> за счет возврата постоянных и автонапоминаний</li>
           <li><strong>Плавное повышение прайса</strong> без потери ядра постоянных клиентов</li>
         </ul>
-        <div class="summary-quote">
-          <strong>Валерий Панков:</strong> инженер-дефектоскопист в прошлом, владелец бьюти-бизнеса (пик по CRM 852 000 ₽/мес). Помогаю выстраивать спокойную систему, где цифры предсказуемы.
+        <div class="quote-strip">
+          <strong>Валерий Панков:</strong> инженер-дефектоскопист в прошлом, владелец бьюти-бизнеса (пик по CRM 852 000 ₽/мес). Строю спокойные системы, где цифры понятны с первого экрана.
         </div>
       </aside>
     </div>
   </section>
 
-  <section id="articles" class="section section--cream">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-tag">Практические материалы</span>
-        <h2>Два коротких разбора для быстрого старта</h2>
-        <p>Без воды и медицинских советов: только бизнес-инструменты, которые можно внедрить в работу кабинета на этой неделе.</p>
-      </div>
-      <div class="grid-2">
-        <article class="article-card">
-          <span class="pill-orange">Продажи без давления</span>
-          <h3>Как спокойно говорить о ценности и стоимости</h3>
-          <p>Разбираем 4 шага делового общения на первой встрече: вопросы о задаче, прозрачный расчет стоимости, логика регулярных визитов и уважение к бюджету клиента.</p>
-          <div>
-            <button type="button" class="btn btn-soft-orange" data-open-modal="modal-sales">Открыть разбор статьи</button>
-          </div>
-        </article>
-        <article class="article-card">
-          <span class="pill-green">Автоматизация кабинета</span>
-          <h3>CRM как фундамент стабильной записи</h3>
-          <p>Зачем частному мастеру уходить от бумажного блокнота, как настроить автонапоминания, вернуть спящую базу и видеть реальные цифры загрузки с телефона.</p>
-          <div>
-            <button type="button" class="btn btn-soft-green" data-open-modal="modal-crm">Открыть разбор статьи</button>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section id="channels" class="section section--white">
     <div class="container">
-      <div class="section-head">
-        <span class="section-tag">Удобная воронка</span>
-        <h2>Заберите план в привычном мессенджере или выберите окно</h2>
+      <div class="section-head reveal">
+        <span class="kicker">Выбор в 1 клик</span>
+        <h2>Запишитесь на 30 минут или заберите план в удобном боте</h2>
         <p>Кодовое слово <strong>ПЛАН</strong> во всех ботах выдает три практических подарка для наведения порядка в записи и прайсе.</p>
       </div>
-      <div class="grid-2">
+      <div class="channel-grid reveal">
         <div class="channel-card">
-          <span class="pill-orange">Быстрая запись</span>
+          <span class="pill pill-orange" style="width: fit-content;">Быстрая запись</span>
           <h3>DIKIDI (бесплатные 30 минут)</h3>
           <p>Свободные окна: Пн-Чт, 14:00-20:00 Уфа (12:00-18:00 МСК). Пт-Вс выходные.</p>
-          <div class="channel-links">
+          <div class="channel-actions">
             <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Выбрать время в DIKIDI</a>
           </div>
         </div>
         <div class="channel-card">
-          <span class="pill-green">Telegram</span>
+          <span class="pill pill-green" style="width: fit-content;">Telegram</span>
           <h3>Бот и канал «Косметолог и деньги»</h3>
           <p>Короткие разборы, цифры кейсов и автовыдача материалов по слову ПЛАН.</p>
-          <div class="channel-links">
+          <div class="channel-actions">
             <a href="https://t.me/cosmetolog_money_bot" target="_blank" rel="noopener noreferrer" class="btn btn-green btn-sm">Открыть TG-бота</a>
             <a href="https://t.me/cosmetolog_money" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Канал TG</a>
           </div>
         </div>
         <div class="channel-card">
-          <span class="pill-green">Мессенджер MAX</span>
+          <span class="pill pill-green" style="width: fit-content;">Мессенджер MAX</span>
           <h3>MAX-бот и канал</h3>
-          <p>Удобная выдача подарков в MAX и прямой контакт для записи на диагностику.</p>
-          <div class="channel-links">
+          <p>Удобная выдача подарков в MAX и прямой профиль для связи и записи.</p>
+          <div class="channel-actions">
             <a href="https://max.ru/se14928272_bot" target="_blank" rel="noopener noreferrer" class="btn btn-green btn-sm">Открыть MAX-бота</a>
             <a href="https://max.ru/channel_cosmetolog_money" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Канал MAX</a>
           </div>
         </div>
         <div class="channel-card">
-          <span class="pill-orange">ВКонтакте</span>
+          <span class="pill pill-orange" style="width: fit-content;">ВКонтакте</span>
           <h3>Бот Senler и сообщество ВК</h3>
           <p>Подарки в ВК по слову ПЛАН, реальные кейсы в альбоме и живые отзывы мастеров.</p>
-          <div class="channel-links">
+          <div class="channel-actions">
             <a href="https://vk.cc/d4IqT0" target="_blank" rel="noopener noreferrer" class="btn btn-soft-orange btn-sm">Бот ВК (Senler)</a>
             <a href="https://vk.ru/cosmetolog_money" target="_blank" rel="noopener noreferrer" class="btn btn-soft-green btn-sm">Сообщество ВК</a>
           </div>
@@ -1074,23 +1349,50 @@
     </div>
   </section>
 
+  <section id="articles" class="section section--linen">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Практические материалы</span>
+        <h2>Два коротких разбора для быстрого старта</h2>
+        <p>Только бизнес-инструменты: общение с клиентом, прозрачная стоимость и порядок в записи.</p>
+      </div>
+      <div class="grid-2 reveal">
+        <article class="article-card">
+          <span class="pill pill-orange" style="width: fit-content;">Продажи без давления</span>
+          <h3>Как спокойно говорить о ценности и стоимости</h3>
+          <p>Четыре шага делового общения на первой встрече: вопросы о задаче, понятный расчет бюджета, логика регулярных визитов и бронь следующего окна.</p>
+          <div>
+            <button type="button" class="btn btn-soft-orange" data-open-modal="modal-sales">Открыть разбор статьи</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="pill pill-green" style="width: fit-content;">Автоматизация кабинета</span>
+          <h3>CRM как фундамент стабильной записи</h3>
+          <p>Зачем уходить от бумажного блокнота, как настроить автонапоминания, вернуть спящую базу и видеть реальные цифры загрузки с телефона.</p>
+          <div>
+            <button type="button" class="btn btn-soft-green" data-open-modal="modal-crm">Открыть разбор статьи</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="cta-form" class="section section--dark">
     <div class="container cta-grid">
-      <div>
+      <div class="reveal">
         <div class="section-head">
-          <span class="section-tag">Бесплатная диагностика</span>
+          <span class="kicker">Бесплатная диагностика</span>
           <h2>30-минутный разбор вашей системы записи и дохода</h2>
           <p>Личная онлайн-встреча с Валерием Панковым в Zoom или Telegram. Спокойно разберем цифры, без давления и навязывания.</p>
         </div>
-        <ul class="cta-points">
-          <li>Найдем главную утечку денег и свободного времени в вашем графике</li>
+        <ul class="cta-list">
+          <li>Найдем главную утечку денег и свободного времени в графике</li>
           <li>Посчитаем реальную стоимость часа и потенциал роста прайса</li>
           <li>Определим 3 понятных шага на ближайшие 30 дней</li>
           <li>Свободные дни: Пн-Чт, 14:00-20:00 Уфа (12:00-18:00 МСК)</li>
         </ul>
       </div>
-
-      <div class="form-box">
+      <div class="form-card reveal">
         <form id="main-contact-form" action="https://formspree.io/f/xlgejjdp" method="POST">
           <div class="field">
             <label for="f-name">Ваше имя *</label>
@@ -1106,7 +1408,7 @@
           </div>
           <button type="submit" class="btn btn-primary" style="width: 100%;">Записаться на 30-минутную диагностику</button>
           <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
-          <p class="form-hint">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой обработки данных</a>. Или выберите время сразу в <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer">DIKIDI</a>, напишите в <a href="https://t.me/Valeriy_Pankov" target="_blank" rel="noopener noreferrer">Telegram</a> или <a href="https://max.ru/u/f9LHodD0cOIY4AxMGRmLSmR3ktwdvR9i_TYcn8sKtbOhl1Jh7IIAXoB3x-s" target="_blank" rel="noopener noreferrer">MAX</a>.</p>
+          <p class="form-hint">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой обработки данных</a>. Или выберите окно в <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer">DIKIDI</a>, напишите в <a href="https://t.me/Valeriy_Pankov" target="_blank" rel="noopener noreferrer">Telegram</a> или <a href="https://max.ru/u/f9LHodD0cOIY4AxMGRmLSmR3ktwdvR9i_TYcn8sKtbOhl1Jh7IIAXoB3x-s" target="_blank" rel="noopener noreferrer">MAX</a>.</p>
         </form>
       </div>
     </div>
@@ -1133,7 +1435,7 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Сообщества и личная связь</h4>
+        <h4>Сообщества и связь</h4>
         <ul>
           <li><a href="tel:+79174178388">+7 917 417-83-88 (Пн-Чт 14:00-20:00 Уфа)</a></li>
           <li><a href="https://t.me/Valeriy_Pankov" target="_blank" rel="noopener noreferrer">Личный Telegram: @Valeriy_Pankov</a></li>
@@ -1159,17 +1461,18 @@
   </div>
 </footer>
 
+</div>
+
 <nav class="mobile-bar" aria-label="Быстрые действия">
   <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-primary">DIKIDI 30 мин</a>
   <a href="https://t.me/cosmetolog_money_bot" target="_blank" rel="noopener noreferrer" class="btn btn-green">TG-бот</a>
-  <a href="https://max.ru/se14928272_bot" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">MAX-бот</a>
+  <a href="https://max.ru/se14928272_bot" target="_blank" rel="noopener noreferrer" class="btn btn-glass">MAX-бот</a>
 </nav>
 
-<!-- Modal: Sales -->
-<div id="modal-sales" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sales-title">
+<div id="modal-sales" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sales-title" aria-hidden="true">
   <div class="modal-box">
     <button type="button" class="modal-close" data-close-modal aria-label="Закрыть статью">×</button>
-    <span class="pill-orange" style="margin-bottom: 10px;">Продажи без давления</span>
+    <span class="pill pill-orange" style="margin-bottom: 10px;">Продажи без давления</span>
     <h3 id="modal-sales-title">Как спокойно говорить о ценности и стоимости</h3>
     <p>Главная ошибка на первичной встрече: озвучивать цену в отрыве от задачи клиента. Инженерный подход строится через спокойный диалог и прозрачные условия.</p>
     <h4>Алгоритм делового общения:</h4>
@@ -1177,7 +1480,7 @@
       <li><strong>Уточните прошлый опыт.</strong> Спросите, что клиент уже пробовал, что понравилось по сервису и какой результат хочет получить по времени и бюджету.</li>
       <li><strong>Покажите маршрут и сроки.</strong> Объясните логику регулярных визитов и этапы работы понятным языком, без сложных терминов.</li>
       <li><strong>Озвучьте полную стоимость заранее.</strong> Когда человек понимает бюджет на месяц или курс вперед, снимается страх скрытых доплат.</li>
-      <li><strong>Зафиксируйте следующий шаг.</strong> Предложите забронировать удобное окно прямо у администратора или через онлайн-запись.</li>
+      <li><strong>Зафиксируйте следующий шаг.</strong> Предложите забронировать удобное окно сразу через онлайн-запись.</li>
     </ul>
     <div class="modal-quote">
       «Давайте сразу зафиксируем понятный график визитов и итоговую стоимость заранее, чтобы у вас не было неожиданных трат, а окно было закреплено в удобное время».
@@ -1186,11 +1489,10 @@
   </div>
 </div>
 
-<!-- Modal: CRM -->
-<div id="modal-crm" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-crm-title">
+<div id="modal-crm" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-crm-title" aria-hidden="true">
   <div class="modal-box">
     <button type="button" class="modal-close" data-close-modal aria-label="Закрыть статью">×</button>
-    <span class="pill-green" style="margin-bottom: 10px;">Автоматизация кабинета</span>
+    <span class="pill pill-green" style="margin-bottom: 10px;">Автоматизация кабинета</span>
     <h3 id="modal-crm-title">CRM как фундамент стабильной записи</h3>
     <p>CRM это не просто календарь в телефоне. Это рабочий контур кабинета, который удерживает базу клиентов и показывает реальную экономику бизнеса.</p>
     <h4>Что меняет внедрение CRM:</h4>
@@ -1204,41 +1506,182 @@
     <ul>
       <li>Удобное мобильное приложение и онлайн-запись по короткой ссылке.</li>
       <li>Автоматические уведомления в мессенджеры и SMS.</li>
-      <li>Понятный интерфейс без лишних перегруженных модулей.</li>
+      <li>Понятный интерфейс без перегруженных модулей.</li>
     </ul>
     <a href="https://dikidi.ru/1896700" target="_blank" rel="noopener noreferrer" class="btn btn-green" style="width: 100%;">Подобрать CRM на 30-минутной диагностике</a>
   </div>
 </div>
 
 <script>
-  document.querySelectorAll('[data-open-modal]').forEach(function (btn) {
+(function () {
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finePointer = window.matchMedia('(pointer: fine)').matches;
+
+  // 1. Instant pointerdown tactile press feedback (zero click latency)
+  document.querySelectorAll('.btn, .seg-btn').forEach(function (el) {
+    el.addEventListener('pointerdown', function () { el.classList.add('is-pressed'); });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (ev) {
+      el.addEventListener(ev, function () { el.classList.remove('is-pressed'); });
+    });
+  });
+
+  // 2. Smooth rAF 3D tilt + specular glare on Hero portrait
+  var tiltCard = document.getElementById('hero-tilt-card');
+  var glare = document.getElementById('hero-glare');
+  if (tiltCard && finePointer && !reduceMotion) {
+    var tx = 0, ty = 0, cx = 0, cy = 0, rafId = null;
+    function renderTilt() {
+      cx += (tx - cx) * 0.14;
+      cy += (ty - cy) * 0.14;
+      tiltCard.style.transform = 'rotateX(' + cx.toFixed(2) + 'deg) rotateY(' + cy.toFixed(2) + 'deg)';
+      if (Math.abs(tx - cx) > 0.02 || Math.abs(ty - cy) > 0.02) {
+        rafId = requestAnimationFrame(renderTilt);
+      } else {
+        rafId = null;
+      }
+    }
+    tiltCard.addEventListener('pointermove', function (e) {
+      var r = tiltCard.getBoundingClientRect();
+      var nx = (e.clientX - r.left) / r.width;
+      var ny = (e.clientY - r.top) / r.height;
+      ty = (nx - 0.5) * 10;
+      tx = -(ny - 0.5) * 10;
+      if (glare) {
+        glare.style.background = 'radial-gradient(circle at ' + (nx * 100).toFixed(1) + '% ' + (ny * 100).toFixed(1) + '%, rgba(255,255,255,0.28) 0%, transparent 58%)';
+      }
+      if (!rafId) rafId = requestAnimationFrame(renderTilt);
+    });
+    tiltCard.addEventListener('pointerleave', function () {
+      tx = 0; ty = 0;
+      if (!rafId) rafId = requestAnimationFrame(renderTilt);
+    });
+  }
+
+  // 3. Subtle scroll-linked parallax on Hero 3D grid & ambient orbs
+  var gridPlane = document.getElementById('hero-grid-plane');
+  var orb1 = document.getElementById('hero-orb-1');
+  var orb2 = document.getElementById('hero-orb-2');
+  if (!reduceMotion && (gridPlane || orb1 || orb2)) {
+    var scrollTick = false;
+    window.addEventListener('scroll', function () {
+      if (scrollTick) return;
+      scrollTick = true;
+      requestAnimationFrame(function () {
+        var y = Math.min(window.scrollY, 900);
+        if (gridPlane) gridPlane.style.transform = 'perspective(900px) rotateX(60deg) translate3d(0,' + (-10 + y * 0.035).toFixed(2) + '%,0) scale(1.25)';
+        if (orb1) orb1.style.transform = 'translate3d(0,' + (y * 0.08).toFixed(1) + 'px,0)';
+        if (orb2) orb2.style.transform = 'translate3d(0,' + (-y * 0.06).toFixed(1) + 'px,0)';
+        scrollTick = false;
+      });
+    }, { passive: true });
+  }
+
+  // 4. Safe progressive-enhancement scroll reveal (never hides content permanently)
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    document.documentElement.classList.add('js-animate');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('will-reveal');
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05 });
+    reveals.forEach(function (el) {
+      var rect = el.getBoundingClientRect();
+      if (rect.top > window.innerHeight * 0.95) {
+        el.classList.add('will-reveal');
+        io.observe(el);
+      } else {
+        el.classList.add('is-visible');
+      }
+    });
+    setTimeout(function () {
+      reveals.forEach(function (el) {
+        el.classList.remove('will-reveal');
+        el.classList.add('is-visible');
+      });
+    }, 900);
+  }
+
+  // 5. Interactive Cabinet Loss Calculator
+  var sClients = document.getElementById('calc-clients');
+  var sTicket = document.getElementById('calc-ticket');
+  var sLoss = document.getElementById('calc-loss');
+  function fmtRub(n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
+  function updateCalc() {
+    if (!sClients || !sTicket || !sLoss) return;
+    var c = Number(sClients.value);
+    var t = Number(sTicket.value);
+    var l = Number(sLoss.value);
+    var currentMonth = c * t * 4;
+    var lostMonth = currentMonth * (l / 100);
+    document.getElementById('val-clients').textContent = c + ' чел.';
+    document.getElementById('val-ticket').textContent = fmtRub(t);
+    document.getElementById('val-loss').textContent = l + '%';
+    document.getElementById('calc-current-month').textContent = fmtRub(currentMonth);
+    document.getElementById('calc-lost-month').textContent = fmtRub(lostMonth);
+    document.getElementById('calc-year').textContent = fmtRub(lostMonth * 12);
+  }
+  [sClients, sTicket, sLoss].forEach(function (inp) {
+    if (inp) inp.addEventListener('input', updateCalc);
+  });
+  updateCalc();
+
+  // 6. Segmented sliding case switcher
+  var segBtns = document.querySelectorAll('.seg-btn');
+  var caseThumb = document.getElementById('case-thumb');
+  var casePanels = document.querySelectorAll('.case-panel');
+  segBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var target = document.getElementById(btn.getAttribute('data-open-modal'));
-      if (target) {
-        target.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      }
+      var idx = Number(btn.getAttribute('data-case'));
+      segBtns.forEach(function (b) { b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
+      if (caseThumb) caseThumb.style.transform = 'translateX(' + (idx * 100) + '%)';
+      casePanels.forEach(function (p) {
+        p.classList.toggle('active', Number(p.getAttribute('data-case-panel')) === idx);
+      });
     });
   });
 
-  document.querySelectorAll('.modal-backdrop').forEach(function (modal) {
-    modal.addEventListener('click', function (e) {
-      if (e.target === modal || e.target.closest('[data-close-modal]')) {
-        modal.classList.remove('open');
-        document.body.style.overflow = '';
-      }
+  // 7. Depth-scaled Modal Sheets
+  var lastTrigger = null;
+  function openModal(id, trigger) {
+    var modal = document.getElementById(id);
+    if (!modal) return;
+    lastTrigger = trigger || document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+    document.body.style.overflow = 'hidden';
+    var closeBtn = modal.querySelector('[data-close-modal]');
+    if (closeBtn) closeBtn.focus();
+    if (typeof ym !== 'undefined') ym(106064210, 'reachGoal', 'modal_open_' + id.replace('modal-', ''));
+  }
+  function closeModal(modal) {
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+    document.body.style.overflow = '';
+    if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function (b) {
+    b.addEventListener('click', function () { openModal(b.getAttribute('data-open-modal'), b); });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function (m) {
+    m.addEventListener('click', function (e) {
+      if (e.target === m || e.target.closest('[data-close-modal]')) closeModal(m);
     });
   });
-
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
-      document.querySelectorAll('.modal-backdrop.open').forEach(function (m) {
-        m.classList.remove('open');
-      });
-      document.body.style.overflow = '';
+      document.querySelectorAll('.modal-backdrop.open').forEach(closeModal);
     }
   });
 
+  // 8. Formspree async submission
   var form = document.getElementById('main-contact-form');
   var statusBox = document.getElementById('form-status');
   if (form) {
@@ -1256,19 +1699,21 @@
         if (res.ok) {
           form.reset();
           statusBox.className = 'form-status ok';
-          statusBox.textContent = 'Заявка отправлена. Свяжусь в рабочее время (Пн-Чт 14:00-20:00 Уфа). Для мгновенного выбора окна используйте ссылку DIKIDI выше.';
+          statusBox.textContent = 'Заявка отправлена. Свяжусь в рабочее время (Пн-Чт 14:00-20:00 Уфа). Для мгновенного выбора окна используйте DIKIDI выше.';
+          if (typeof ym !== 'undefined') ym(106064210, 'reachGoal', 'form_submit_ok');
         } else {
           statusBox.className = 'form-status err';
-          statusBox.textContent = 'Не удалось отправить форму. Напишите напрямую в Telegram @Valeriy_Pankov или запишитесь через DIKIDI.';
+          statusBox.textContent = 'Не удалось отправить форму. Напишите в Telegram @Valeriy_Pankov или запишитесь через DIKIDI.';
         }
       } catch (err) {
         statusBox.className = 'form-status err';
-        statusBox.textContent = 'Ошибка соединения. Пожалуйста, запишитесь через DIKIDI или напишите в MAX/Telegram.';
+        statusBox.textContent = 'Ошибка соединения. Запишитесь через DIKIDI или напишите в MAX/Telegram.';
       } finally {
         submitBtn.disabled = false;
       }
     });
   }
+})();
 </script>
 
 <!-- Yandex.Metrika counter -->
